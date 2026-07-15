@@ -1,0 +1,30 @@
+{
+  "model": "mistralai/Voxtral-Small-24B-2507",
+  "compute_type": "4-bit + CPU Offload",
+  "lang_config": "auto (ASR)",
+  "model_load_time_sec": 1155.3,
+  "model_vram_allocated_mb": 5554.0,
+  "model_vram_reserved_mb": 5554.0,
+  "results": [
+    {
+      "audio_file": "(Jalin-AFO) 32.33-Meeting-ID.wav",
+      "file_size_mb": 59.6,
+      "audio_duration_sec": 1953.3,
+      "inference_time_sec": 16.0,
+      "rtf": 0.0082,
+      "vram_allocated_mb": 7302.0,
+      "vram_reserved_mb": 7302.0,
+      "transcription_length_chars": 0
+    },
+    {
+      "audio_file": "(Jalin-ITO) 1.30.37-Meeting-ID.wav",
+      "file_size_mb": 165.9,
+      "audio_duration_sec": 5437.4,
+      "inference_time_sec": 13.5,
+      "rtf": 0.0025,
+      "vram_allocated_mb": 10212.0,
+      "vram_reserved_mb": 10212.0,
+      "transcription_length_chars": 0
+    }
+  ]
+}

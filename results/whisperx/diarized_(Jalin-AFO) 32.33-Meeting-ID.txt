@@ -1,0 +1,1094 @@
+[SPEAKER_02] (00:00 - 00:00)
+Apa SIM ini?
+
+[SPEAKER_02] (00:02 - 00:04)
+SIM program.
+
+[SPEAKER_02] (00:05 - 00:05)
+OS SIM.
+
+[SPEAKER_02] (00:06 - 00:08)
+Kapabilitas enggak ini?
+
+[SPEAKER_02] (00:12 - 00:13)
+Bukan.
+
+[SPEAKER_02] (00:14 - 00:15)
+Bukan.
+
+[SPEAKER_02] (00:15 - 00:16)
+Bukan kapabilitas.
+
+[SPEAKER_02] (00:17 - 00:18)
+Interface?
+
+[SPEAKER_02] (00:18 - 00:19)
+Kapabilitas bukan.
+
+[SPEAKER_02] (00:20 - 00:26)
+Bukan.
+
+[SPEAKER_02] (00:26 - 00:27)
+Ini mobile apps.
+
+[SPEAKER_02] (00:27 - 00:28)
+Kapabilitas bukan.
+
+[SPEAKER_02] (00:31 - 00:55)
+ya jadi Anda lupakan teknologi dulu ya karena teknologi di bawah ini misalnya mobile itu teknologi berarti nanti supaya enggak kecampur kalau mobile ini dijadikan kapabilitas malah kecampur itu nanti Anda mikir mobil ini apa ya jadi
+
+[SPEAKER_02] (00:56 - 00:56)
+dihilangkan dulu.
+
+[SPEAKER_02] (00:57 - 01:04)
+Jadi yang didapat di sini satu broadcast ya.
+
+[SPEAKER_02] (01:04 - 01:06)
+Ini proses berlangganan dan aktivasi.
+
+[SPEAKER_02] (01:07 - 01:12)
+Yang mana?
+
+[SPEAKER_02] (01:12 - 01:12)
+Atau aktivasi?
+
+[SPEAKER_02] (01:13 - 01:14)
+Berlangganan.
+
+[SPEAKER_02] (01:14 - 01:16)
+Aktivasi enggak usah karena ikut berlangganan.
+
+[SPEAKER_02] (01:17 - 01:17)
+Gitu ya caranya.
+
+[SPEAKER_02] (01:19 - 01:20)
+Ngerti maksudnya ya?
+
+[SPEAKER_02] (01:20 - 01:21)
+Paham maksudnya?
+
+[SPEAKER_02] (01:22 - 01:22)
+Ya.
+
+[SPEAKER_02] (01:22 - 01:25)
+Konsepnya adalah berlangganan.
+
+[SPEAKER_02] (01:26 - 01:30)
+Karena konsep ini akan membedakan dengan misalkan aplikasi ini diberikan ke orang.
+
+[SPEAKER_02] (01:30 - 01:31)
+Gitu ya.
+
+[SPEAKER_02] (01:32 - 01:35)
+Maka akan berbeda kapabilitasnya.
+
+[SPEAKER_02] (01:35 - 01:39)
+Tapi aktivasi tidak termasuk di dalam kapabilitas.
+
+[SPEAKER_02] (01:39 - 01:39)
+Karena apa?
+
+[SPEAKER_02] (01:40 - 01:43)
+Dia ikut dalam kapabilitas berlangganan.
+
+[SPEAKER_02] (01:44 - 01:45)
+Gitu ya.
+
+[SPEAKER_02] (01:45 - 01:47)
+Ini di hasil tebal aja ya.
+
+[SPEAKER_02] (01:51 - 01:56)
+Namun untuk roadmap 1, yaitu postgram 1, akan dilakukan delivery gratis.
+
+[SPEAKER_02] (01:57 - 01:58)
+Masuk enggak?
+
+[SPEAKER_02] (01:58 - 01:59)
+Enggak.
+
+[SPEAKER_02] (01:59 - 02:00)
+Itu ya, sudah tahu ya berarti.
+
+[SPEAKER_02] (02:01 - 02:10)
+Kepada semua sekolah, instalasi, untuk memperkenalkan, melakukan uji coba, ada pun satu diantisipasi kendala muncul.
+
+[SPEAKER_02] (02:11 - 02:14)
+Minimum proses aktifasi pada sekolah.
+
+[SPEAKER_02] (02:18 - 02:24)
+Ini minimum proses, enggak kita lihat kapabilitasnya tuh Ini enggak masuk kan?
+
+[SPEAKER_02] (02:25 - 02:32)
+Tata cara penggunaan program enggak masuk kan?
+
+[SPEAKER_02] (02:32 - 02:39)
+Kenapa kita hanya dapat sedikit kapabilitas?
+
+[SPEAKER_02] (02:39 - 02:42)
+Kan hanya ini, berkes sama berlangganan
+
+[SPEAKER_02] (02:44 - 02:45)
+Padahal itu masih umum.
+
+[SPEAKER_02] (02:45 - 02:52)
+Tapi enggak menceritakan postgram ini apa.
+
+[SPEAKER_02] (02:52 - 02:54)
+Ya enggak?
+
+[SPEAKER_02] (02:54 - 02:58)
+Konteksnya postgram itu apa tidak diceritakan di sini.
+
+[SPEAKER_02] (02:58 - 03:02)
+Anda hanya melihat bahwa postgram itu aplikasi broadcast yang berlangganan.
+
+[SPEAKER_02] (03:02 - 03:03)
+Gitu saja.
+
+[SPEAKER_02] (03:03 - 03:05)
+Tapi enggak masuk konteksnya.
+
+[SPEAKER_02] (03:07 - 03:09)
+Coba di video itu konteksnya enggak?
+
+[SPEAKER_02] (03:09 - 03:36)
+dia langsung tahu itu pizza, orang langsung membayang toko pizza tapi kalau di sini saya belum kebayang kira-kira ini perusahaan sistemnya kayak apa enggak kebayang poskram itu apa nah itu kegagalan seorang SA dalam membuat atau merangkum lagi kan coba sekarang gini kalau ada aplikasi yang kapabilitasnya
+
+[SPEAKER_02] (03:38 - 04:05)
+Gak apa-apa ini latihan kan Ya latihan ya Cuma kan ini kan gak ada Kalau di Youtube kan gak ada Coba aplikasi yang bisa Broadcast dan berlangganan Kebayang gak kira-kira aplikasi apa Gak terbayang Karena gak ketemu konteksnya Iya gak Aplikasi ini untuk sekolah Masih belum terbayang
+
+[SPEAKER_01] (04:09 - 04:13)
+Betul enggak?
+
+[SPEAKER_02] (04:14 - 04:19)
+Nah, sekarang ini jebakannya apa?
+
+[SPEAKER_02] (04:19 - 04:20)
+Jebakannya.
+
+[SPEAKER_02] (04:21 - 04:22)
+Terjebak di mana?
+
+[SPEAKER_02] (04:24 - 04:28)
+Terjebak di ini.
+
+[SPEAKER_02] (04:28 - 04:29)
+Operasional.
+
+[SPEAKER_02] (04:30 - 04:31)
+Paham ya?
+
+[SPEAKER_02] (04:32 - 04:34)
+Aktivasi itu adalah urusan operasional.
+
+[SPEAKER_02] (04:37 - 04:45)
+Jadi terjebak di situ, terus kemudian tata cara penggunaan ini sudah operasional.
+
+[SPEAKER_02] (04:47 - 04:50)
+Jadi yang ketemu hanya dua ini.
+
+[SPEAKER_02] (04:50 - 04:55)
+Berarti kalau ketemu begini, misalkan kita ketemu user yang ceritanya kayak begini, kejar terus.
+
+[SPEAKER_02] (04:55 - 04:56)
+Konteksnya apa?
+
+[SPEAKER_02] (05:08 - 05:12)
+Ada yang tanyakan di sini?
+
+[SPEAKER_02] (05:12 - 05:13)
+Itu cara cepat.
+
+[SPEAKER_02] (05:15 - 05:16)
+Memang butuh pengalaman.
+
+[SPEAKER_02] (05:17 - 05:23)
+Nanti kalau sudah tahu, ketemu user itu sudah tahu, oh saya harus dapat poin ini, poin ini, poin ini, poin ini.
+
+[SPEAKER_02] (05:24 - 05:25)
+Jadi enggak segedar ketemu.
+
+[SPEAKER_02] (05:25 - 05:28)
+Oh poin ini harus saya dapat, poin ini harus dapat.
+
+[SPEAKER_02] (05:33 - 05:37)
+Saya ada klien yang kemudian datang ke Malang, ke rumah, cerita
+
+[SPEAKER_02] (05:39 - 05:42)
+Ini, buatkan aplikasi ini, tapi aplikasinya rusak.
+
+[SPEAKER_02] (05:42 - 05:44)
+Ya sudah.
+
+[SPEAKER_02] (05:44 - 05:48)
+Karena aplikasinya rusak, saya bilang, ya sudah, gak usah.
+
+[SPEAKER_02] (05:48 - 05:50)
+Gak usah cerita.
+
+[SPEAKER_02] (05:50 - 05:51)
+Gimana caranya?
+
+[SPEAKER_02] (05:52 - 05:55)
+Tolong capture itu semua yang rusak.
+
+[SPEAKER_02] (05:55 - 05:56)
+Di-capture semua.
+
+[SPEAKER_02] (05:57 - 05:58)
+UI-UI-nya yang rusak.
+
+[SPEAKER_02] (06:00 - 06:01)
+Terus, saya ngerjakan apa?
+
+[SPEAKER_02] (06:02 - 06:03)
+Jadi enggak usah cerita.
+
+[SPEAKER_02] (06:04 - 06:07)
+Saya kirim ya, capture aplikasi yang rusak itu, kirim ke email.
+
+[SPEAKER_02] (06:08 - 06:09)
+Saya kirim semua, capture semua.
+
+[SPEAKER_02] (06:10 - 06:13)
+Di capture itu saya langsung tahu kapabilitasnya, langsung saya buat.
+
+[SPEAKER_02] (06:14 - 06:15)
+Yang saya buat, apa yang betul?
+
+[SPEAKER_02] (06:15 - 06:18)
+Enggak, yang saya buat persis dengan yang rusak.
+
+[SPEAKER_02] (06:18 - 06:21)
+Tetapi, desainnya siap diubah.
+
+[SPEAKER_02] (06:22 - 06:23)
+Arsiteknya siap diubah.
+
+[SPEAKER_02] (06:24 - 06:25)
+Begitu orangnya datang,
+
+[SPEAKER_02] (06:26 - 06:30)
+Loh, ini saya duplikat dari yang rusak ya, ini aplikasinya.
+
+[SPEAKER_02] (06:30 - 06:32)
+Ini harus bagaimana, ini harus bagaimana.
+
+[SPEAKER_02] (06:32 - 06:37)
+Itu jauh lebih cepat daripada dia cerita.
+
+[SPEAKER_02] (06:37 - 06:38)
+Oh Pak, ini kurang ini, langsung saya ubah.
+
+[SPEAKER_02] (06:39 - 06:41)
+Ganti ini ya, ganti ini, ganti ini.
+
+[SPEAKER_02] (06:42 - 06:46)
+Sama dengan merubah arsitektur yang aplikasi tadi.
+
+[SPEAKER_02] (06:46 - 06:53)
+Hanya digeser-geser-geser saja tanpa kemudian diapa-apakan langsung berubah aplikasi.
+
+[SPEAKER_02] (06:55 - 07:25)
+ini saya buat monolitik misalkan begitu ya udah misalkan berubah dari ini ya misalnya saya ubah itu hanya geser gini saja ya kalau monolitik itu kan gini new, package, kemudian ada models ini ya kemudian ada controller sendiri, ini monolitik ya controller
+
+[SPEAKER_01] (07:27 - 07:31)
+Ini tinggal model yang ada di sini saya geser.
+
+[SPEAKER_01] (07:37 - 07:38)
+Apakah aplikasi jadi error?
+
+[SPEAKER_02] (07:39 - 07:40)
+Jawabnya enggak error.
+
+[SPEAKER_02] (07:41 - 07:44)
+Meskipun dipindah gini, dijalankan tetap jalan.
+
+[SPEAKER_02] (07:45 - 07:49)
+Padahal filenya pindah.
+
+[SPEAKER_02] (07:49 - 07:50)
+Tetap jalan.
+
+[SPEAKER_02] (07:51 - 07:55)
+Ganti arsitek, tetap jalan.
+
+[SPEAKER_02] (07:55 - 07:56)
+Coba file kita dipindah.
+
+[SPEAKER_02] (07:57 - 08:23)
+kalau berubah dan error berarti arsiteknya desain frameworknya agak bagus nah ini dipindahnya tetap jalan ya yang entitas ini misalkan ini apa tadi ya model ini kan ada modelnya saya pindah ini saya pindah lagi ke sini atau kan saya buat salah
+
+[SPEAKER_02] (08:24 - 08:49)
+bisa pindah, misalkan controller ya saya buat ke model gini harusnya aplikasi tetap jalan meskipun salah lo error ya lo yang share screen siapa?
+
+[SPEAKER_01] (08:49 - 08:50)
+ini masih gak bisa
+
+[SPEAKER_02] (08:55 - 09:15)
+masih belum ya disable oke ya ganti subjek asus 2 ya udah ini ya share screen
+
+[SPEAKER_02] (09:29 - 09:55)
+studi kasus yang pertama yang postgram itu sudah ya sekarang ask free ya asisten virtual pribadi ini berarti ketemu ya kapabilitasnya adalah dia chat gitu ya basis AI masuk gak?
+
+[SPEAKER_02] (09:56 - 09:56)
+Masuk.
+
+[SPEAKER_02] (09:56 - 09:58)
+Pasti akan ditanya, AI-nya yang mana?
+
+[SPEAKER_02] (09:58 - 09:59)
+Modelnya seperti apa?
+
+[SPEAKER_02] (10:00 - 10:00)
+Kan gitu ya?
+
+[SPEAKER_02] (10:01 - 10:03)
+Masuk juga itu kapabilitas.
+
+[SPEAKER_02] (10:04 - 10:05)
+Ini diterangkan enggak?
+
+[SPEAKER_02] (10:06 - 10:09)
+Enggak usah masuk AI.
+
+[SPEAKER_02] (10:09 - 10:13)
+Itu ada teknik dari salah satu Superficial Learning.
+
+[SPEAKER_02] (10:14 - 10:18)
+Ini sebenarnya enggak usah diceritakan.
+
+[SPEAKER_02] (10:18 - 10:21)
+Kalau bikin ya, ini enggak usah.
+
+[SPEAKER_02] (10:21 - 10:23)
+Jadi paling gampang itu
+
+[SPEAKER_02] (10:25 - 10:28)
+Yang penjelasan, hapus, hapus, hapus.
+
+[SPEAKER_02] (10:28 - 10:30)
+Data, hapus, hapus.
+
+[SPEAKER_02] (10:30 - 10:34)
+Karena data layarnya di bawah.
+
+[SPEAKER_02] (10:34 - 10:36)
+Teknologi layarnya di bawah.
+
+[SPEAKER_02] (10:36 - 10:42)
+Sama juga asisten virtual pribadi, paling gampang dia chat gitu saja.
+
+[SPEAKER_02] (10:42 - 10:43)
+Adalah aplikasi chat.
+
+[SPEAKER_02] (10:44 - 10:47)
+Itu yang berbasis AI.
+
+[SPEAKER_02] (10:48 - 10:50)
+Sudah mewakili ini, ini enggak usah dijelaskan.
+
+[SPEAKER_02] (10:51 - 10:53)
+Terdapat dua jenis layanan asli yang berbeda
+
+[SPEAKER_02] (10:55 - 10:56)
+Data analitik.
+
+[SPEAKER_02] (10:57 - 10:59)
+Masuk nggak?
+
+[SPEAKER_02] (10:59 - 11:00)
+Capability.
+
+[SPEAKER_02] (11:00 - 11:00)
+Jadi dua.
+
+[SPEAKER_02] (11:01 - 11:06)
+Chat yang berbasis AI dengan data analitik dan knowledge base.
+
+[SPEAKER_02] (11:07 - 11:11)
+Nanti knowledge base pasti jadi modul terpisah, sistem terpisah.
+
+[SPEAKER_02] (11:12 - 11:13)
+Diturunkan sendiri.
+
+[SPEAKER_02] (11:14 - 11:16)
+Data analitik itu sendiri.
+
+[SPEAKER_02] (11:19 - 11:21)
+Kemudian, ada empat ya.
+
+[SPEAKER_02] (11:21 - 11:25)
+Bentar, itu sudah dihijau-hijauan ya.
+
+[SPEAKER_02] (11:25 - 11:26)
+Nah ini.
+
+[SPEAKER_02] (11:27 - 11:31)
+Kemudian, nah ini.
+
+[SPEAKER_02] (11:32 - 11:36)
+Diimplementasikan pada layanan simpatiga.
+
+[SPEAKER_02] (11:36 - 11:37)
+Apa ini maksudnya?
+
+[SPEAKER_02] (11:37 - 11:38)
+Aplikasi?
+
+[SPEAKER_02] (11:39 - 11:39)
+Layanan?
+
+[SPEAKER_02] (11:41 - 11:43)
+Integrasi.
+
+[SPEAKER_02] (11:43 - 11:44)
+Itu sistem di luar.
+
+[SPEAKER_02] (11:45 - 11:46)
+Terpisah.
+
+[SPEAKER_02] (11:47 - 11:50)
+Jadi jangan dimasukkan dalam as free.
+
+[SPEAKER_02] (11:51 - 11:53)
+Jangan.
+
+[SPEAKER_02] (11:54 - 11:55)
+Itu sistem di luar.
+
+[SPEAKER_02] (11:55 - 12:00)
+Nanti dibicarakan sendiri ketika kita bicara bahwa tadi ada ya.
+
+[SPEAKER_02] (12:01 - 12:03)
+Sebentar.
+
+[SPEAKER_02] (12:03 - 12:03)
+Bukan, bukan.
+
+[SPEAKER_02] (12:04 - 12:12)
+Ada gambar ini loh yang ini, ini terparti.
+
+[SPEAKER_02] (12:13 - 12:13)
+Di sini ya.
+
+[SPEAKER_02] (12:15 - 12:36)
+di sini terpisah nanti dibicarakan sendiri aplikasi yang hubungannya dengan integrasi karena itu nanti digambar sendiri itu kan ada istilahnya orchestration sama curio
+
+[SPEAKER_02] (12:38 - 13:02)
+nanti komunikasinya itu ada beberapa teknik apakah subscriber apakah apa ya yang link setelah ini ini poin-poin ya setelah langkah ini kerjakan langkah ini eksternal ini ada tekniknya sendiri itu terpisah jangan masukkan kapabilitas kapabilitas itu masih di area 3 ini
+
+[SPEAKER_02] (13:08 - 13:11)
+Balik lagi.
+
+[SPEAKER_02] (13:11 - 13:11)
+Mana ya?
+
+[SPEAKER_02] (13:12 - 13:14)
+Ini.
+
+[SPEAKER_02] (13:14 - 13:15)
+Udah dicoret ya.
+
+[SPEAKER_02] (13:18 - 13:19)
+Nah ini gak usah dijelaskan.
+
+[SPEAKER_02] (13:21 - 13:21)
+Cukup.
+
+[SPEAKER_02] (13:22 - 13:23)
+Oh ada ini.
+
+[SPEAKER_02] (13:26 - 13:27)
+Nah ini gak usah dijelaskan.
+
+[SPEAKER_02] (13:28 - 13:28)
+Maksimal ini.
+
+[SPEAKER_02] (13:29 - 13:30)
+Terbukti dari data setidaknya.
+
+[SPEAKER_02] (13:30 - 13:31)
+Gak usah juga.
+
+[SPEAKER_01] (13:36 - 13:38)
+Ini gak usah, ini kan kasus.
+
+[SPEAKER_01] (13:38 - 13:41)
+Gak usah hapus ya.
+
+[SPEAKER_02] (13:49 - 14:04)
+Nah, kalau problem seperti ini, rendahnya sistem yang lama, sistem yang hanya akan merespon jika ada trigger dari pengguna.
+
+[SPEAKER_02] (14:04 - 14:04)
+Nah,
+
+[SPEAKER_02] (14:04 - 14:12)
+Kita berpikirnya gini, apakah kita akan mereplis atau memperbaiki?
+
+[SPEAKER_00] (14:14 - 14:16)
+Ini.
+
+[SPEAKER_01] (14:16 - 14:21)
+Jadi kalau misalnya kita, oh ini kita replis saja, berarti enggak dihitung.
+
+[SPEAKER_02] (14:23 - 14:27)
+Tapi kalau kita memperbaiki, ini perlu analisa dulu.
+
+[SPEAKER_02] (14:27 - 14:29)
+Kalau diperbaiki bagaimana?
+
+[SPEAKER_02] (14:29 - 14:33)
+Misalkan, oh bukan buatan saya tapi disuruh perbaiki.
+
+[SPEAKER_02] (14:34 - 14:38)
+Kira-kira banyak gak resource yang dibutuhkan?
+
+[SPEAKER_02] (14:38 - 14:39)
+Replace misalnya gitu.
+
+[SPEAKER_02] (14:40 - 14:58)
+Atau kita audit langsung ketika kemudian kita melihat kapabilitas yang lebih tinggi dengan kemudian legasi yang kemudian, oh ini kalau dirubah, misalkan arsiteknya sudah tidak bagus untuk yang kapabilitas yang baru, lebih baik replace semua.
+
+[SPEAKER_02] (14:58 - 14:59)
+Itu caranya.
+
+[SPEAKER_02] (15:01 - 15:26)
+karena yang diubah arsitek, arsitek itu fondasi fondasi dasar bukan hanya sekedar ini ya apa aksesoris yang diubahkan gitu ya kadang saya misalkan ya aplikasi saya buatan saya sendiri ketika kemudian saya lihat bahwa wah ini saya butuh yang baru itu harus bisa gini itu pun saya replace semua
+
+[SPEAKER_02] (15:28 - 15:33)
+Replace saja karena saya targetnya ke depan.
+
+[SPEAKER_02] (15:34 - 15:35)
+Itu harus dipertimbangkan.
+
+[SPEAKER_02] (15:36 - 15:40)
+Tapi kalau ada ketergantungan, itu Anda pikirkan.
+
+[SPEAKER_02] (15:40 - 15:42)
+Ketergantungan itu dibahas sendiri.
+
+[SPEAKER_02] (15:42 - 15:46)
+Ketergantungan misalkan datanya masih terpakai, aplikasinya masih ada.
+
+[SPEAKER_02] (15:46 - 15:50)
+Nanti di layar data arsitek.
+
+[SPEAKER_02] (15:50 - 15:52)
+Jadi itu ada.
+
+[SPEAKER_02] (15:54 - 15:57)
+Ada pembahasannya sendiri, tapi di bawah.
+
+[SPEAKER_02] (15:57 - 15:58)
+Di nanti ya.
+
+[SPEAKER_02] (15:59 - 16:00)
+Sekarang kita temukan kapabilitas.
+
+[SPEAKER_02] (16:01 - 16:05)
+Berdasarkan analisa yang telah dilakukan, perlu adanya penambahan mekanisme dari sisi sistem.
+
+[SPEAKER_02] (16:07 - 16:11)
+Update-nya memberikan notifikasi secara periodik.
+
+[SPEAKER_02] (16:11 - 16:12)
+Misal notifikasi.
+
+[SPEAKER_02] (16:13 - 16:14)
+Notifikasi sebelumnya enggak ada.
+
+[SPEAKER_02] (16:15 - 16:16)
+Sekarang ada.
+
+[SPEAKER_02] (16:17 - 16:17)
+Masuk enggak?
+
+[SPEAKER_02] (16:18 - 16:46)
+masuk ke kapabilitas karena notifikasi itu memungkinkan banyak hal dia kalau misalnya terpisah notifikasi dari sistem jangan digambung ya fungsi jalan lalu notif gitu jangan kalau bisa notifikasi di luar supaya nanti notifikasinya kalau Anda butuh aplikasi notifikasi kepakai yang lain karena Anda bukan aplikasi yang lain notifnya itu jadikan artifact ori
+
+[SPEAKER_02] (16:47 - 16:50)
+Bagaimana desainnya notif jadi artifactory?
+
+[SPEAKER_02] (16:50 - 16:53)
+Maka Anda harus bisa desain abstraksi level independen.
+
+[SPEAKER_02] (16:54 - 16:58)
+Dan disitulah butuh interoperability antar sistem.
+
+[SPEAKER_02] (16:59 - 17:02)
+Nanti ke dependensi manajemen.
+
+[SPEAKER_02] (17:03 - 17:04)
+API kan?
+
+[SPEAKER_02] (17:05 - 17:06)
+Wah jadi API sendiri.
+
+[SPEAKER_02] (17:07 - 17:15)
+Notifikasi API sendiri supaya dia jadi artifactory dan nanti bisa digunakan untuk aplikasi yang lain.
+
+[SPEAKER_02] (17:15 - 17:16)
+Itu caranya.
+
+[SPEAKER_02] (17:17 - 17:43)
+jadi kalau biasanya menyiapkan repository itu disiapkan di server terpisah kita nanti upgrade notifikasinya yang independen itu diupgrade terus jadi tambah semakin bagus sama semakin bagus sama semakin bagus tapi sifat dia independen gak tergantung pada aplikasi yang pakai tapi dia support itu cara desainnya jadi notif masuk ya
+
+[SPEAKER_02] (17:47 - 17:48)
+Sistem menginfokan.
+
+[SPEAKER_01] (17:50 - 17:51)
+Masuk notif.
+
+[SPEAKER_02] (17:52 - 17:52)
+Ya kan?
+
+[SPEAKER_02] (17:53 - 17:54)
+Notifikasi kan?
+
+[SPEAKER_02] (17:54 - 17:58)
+Nah ini masuk sini.
+
+[SPEAKER_02] (17:58 - 18:00)
+Menginfokan pengguna pembaruan.
+
+[SPEAKER_02] (18:03 - 18:05)
+Promo.
+
+[SPEAKER_02] (18:06 - 18:11)
+Promo masuk notif atau terpisah?
+
+[SPEAKER_02] (18:11 - 18:14)
+Promo masuk notif atau terpisah?
+
+[SPEAKER_02] (18:14 - 18:15)
+Terpisah.
+
+[SPEAKER_02] (18:16 - 18:17)
+Kenapa alasannya promo itu?
+
+[SPEAKER_02] (18:18 - 18:25)
+Promo itu memungkinkan ketika dia berkembang, tidak sekedar notif.
+
+[SPEAKER_02] (18:26 - 18:32)
+Notif itu adalah pesan yang kemudian klik menuju ke sana.
+
+[SPEAKER_02] (18:32 - 18:36)
+Kalau promo itu efeknya banyak, bisa ke transaksi.
+
+[SPEAKER_02] (18:37 - 18:41)
+Maka promo itu anggap terpisah.
+
+[SPEAKER_02] (18:41 - 18:45)
+Promo memungkinkan juga dibuat artefak
+
+[SPEAKER_02] (18:49 - 19:13)
+maka kalau misalnya bikin aplikasi misalkan promo-nya kalau bisa independen yang kecil-kecil itu dikumpulkan jadi terpisah kalau promonya diganding dengan produk nanti apa yang terjadi?
+
+[SPEAKER_02] (19:15 - 19:17)
+kopling.
+
+[SPEAKER_02] (19:17 - 19:20)
+Kopling secara kohesi.
+
+[SPEAKER_02] (19:20 - 19:24)
+Jadi koplingnya bukan ke aplikasinya, tapi kemudian dia akan ketergantungan.
+
+[SPEAKER_02] (19:24 - 19:28)
+Promo itu gak akan dipakai ke produk yang lain, gak akan bisa.
+
+[SPEAKER_02] (19:28 - 19:31)
+Karena dia sudah melekat pada produk tertentu.
+
+[SPEAKER_02] (19:31 - 19:36)
+Itu cara berpikir di kapabilitas ya.
+
+[SPEAKER_02] (19:36 - 19:37)
+Udah ya.
+
+[SPEAKER_02] (19:37 - 19:40)
+Berarti kalau sekarang
+
+[SPEAKER_02] (19:42 - 19:47)
+Bisa gak kita mencari kapabilitas yang belum ada di sini?
+
+[SPEAKER_02] (19:47 - 19:54)
+Apa kira-kira?
+
+[SPEAKER_02] (19:54 - 19:57)
+Yang gak ada di tulisan ini.
+
+[SPEAKER_02] (19:57 - 19:58)
+Ada gak?
+
+[SPEAKER_02] (19:59 - 20:08)
+Apa kira-kira?
+
+[SPEAKER_02] (20:08 - 20:10)
+Ya itu termasuk.
+
+[SPEAKER_02] (20:10 - 20:12)
+Itu termasuk.
+
+[SPEAKER_02] (20:12 - 20:14)
+Iya, itu masuk.
+
+[SPEAKER_02] (20:16 - 20:23)
+Karena itu adalah kapabilitas kan. Nah, ditulis di sini padahal sebenarnya kan ditambahkan di sini.
+
+[SPEAKER_02] (20:23 - 20:24)
+Boleh.
+
+[SPEAKER_02] (20:24 - 20:31)
+Yang garis-garis ini diganti dengan kalimat itu.
+
+[SPEAKER_02] (20:32 - 20:36)
+Kenapa kalau saya tanyakan ada enggak yang kurang dari kapabilitas ini?
+
+[SPEAKER_02] (20:36 - 20:37)
+Ya ternyata ada.
+
+[SPEAKER_02] (20:38 - 20:41)
+Ada lagi enggak yang kurang?
+
+[SPEAKER_02] (20:43 - 21:07)
+mengelola pengguna atau user management itu perlu enggak akses terbatas kalau itu turun turun levelnya nanti pasti ada yang butuh di bawahnya tapi enggak masuk kapabilitas karena user management itu umum
+
+[SPEAKER_02] (21:10 - 21:36)
+jadi kita fokus pada karakter dari aplikasi karakter dari aplikasi ini yang spesifik apa user management semua aplikasi menggunakan user management yang umum-umum begitu dipinggirkan dulu agar kita bisa melihat sisi spesifikasinya dari aplikasi tujuannya apa kita menentukan MVP tadi
+
+[SPEAKER_00] (21:38 - 21:43)
+Kalau dengar cerita lebih mudah, tapi menentukan kata-katanya.
+
+[UNKNOWN] (21:43 - 21:45)
+Saya benar-benar tahu, daripada ini saja ya.
+
+[SPEAKER_00] (21:45 - 21:54)
+Ada kata-kata ceritanya, seperti buatan-buatan, yang terhubung dengan sistem kata yang kita inginkan.
+
+[SPEAKER_00] (21:54 - 22:03)
+Dan bisa mungkin ketika kita berhubungan suatu data, misalnya jumlah A, B, C, itu bisa meluangkan data itu ke respon.
+
+[SPEAKER_00] (22:03 - 22:06)
+Kemudian,
+
+[SPEAKER_02] (22:14 - 22:28)
+cerita dari tadi yang ketemu apa kabar hanya satu chat saja Iya kan Iya betul belum komplit belum ketemu problemnya sebenarnya
+
+[SPEAKER_02] (22:46 - 23:05)
+ya tetap chat spesifik apapun tetap chat gitu kan nah maka jangan terjebak ke detail dulu saya menemukan apa saja sih kemampuan ini kapabilitas sama dengan begini saya butuh hp yang saya cari pasti spesifikasi
+
+[SPEAKER_02] (23:07 - 23:12)
+Saya ketika ditanya, HP seperti apa yang diinginkan?
+
+[SPEAKER_02] (23:12 - 23:16)
+Oh saya ingin yang kameranya bagus.
+
+[SPEAKER_02] (23:16 - 23:17)
+Apakah yang lain gak ingin?
+
+[SPEAKER_02] (23:18 - 23:26)
+Pasti yang lain dianggap standar, tapi dia prioritaskan adalah yang kameranya bagus.
+
+[SPEAKER_01] (23:28 - 23:29)
+Bagusnya seperti apa?
+
+[SPEAKER_02] (23:29 - 23:33)
+Gak perlu didetailkan dulu.
+
+[SPEAKER_02] (23:33 - 23:34)
+Gak perlu.
+
+[SPEAKER_04] (23:34 - 23:57)
+yang penting fokusnya saya keinginkan di kamera sebenarnya kan dari asumsinya tadi kan saya itu adalah saya ini adalah usernya gitu kan pengenmu apa kan pengennya adalah ada chatbot sebagai asisten asistennya itu dalam hal artian pengambil keputusan berbasis data
+
+[SPEAKER_04] (23:58 - 24:07)
+Ketika saya tanya data A, dia bisa menampilkan data A dalam bentuk visual ataupun teks dan digunakan di lingkup tertentu.
+
+[SPEAKER_04] (24:07 - 24:09)
+Dan usernya bilang begitu.
+
+[SPEAKER_04] (24:10 - 24:12)
+Nanti asalnya gak tau nanti akan seperti apa.
+
+[SPEAKER_04] (24:12 - 24:15)
+Tapi kan gambaran besarnya kan seperti itu.
+
+[SPEAKER_04] (24:15 - 24:19)
+Dan user memang gak bisa mendeskripsikan kapabilitas itu kadang-kadang kan.
+
+[SPEAKER_02] (24:19 - 24:21)
+Berarti itu butuh pertanyaan selanjutnya.
+
+[SPEAKER_02] (24:22 - 24:27)
+Coba sekarang dari Pak Reza tadi yang ketemu adalah chat.
+
+[SPEAKER_02] (24:27 - 24:31)
+Kemudian dia nyebutkan asistan.
+
+[SPEAKER_02] (24:31 - 24:33)
+Asistannya ini perlu dijelaskan juga.
+
+[SPEAKER_02] (24:33 - 24:36)
+Perlu butuh kedalaman.
+
+[SPEAKER_02] (24:36 - 24:38)
+Nah, terus kemudian konteksnya apa?
+
+[SPEAKER_02] (24:38 - 24:40)
+Jadi data tertentu itu enggak boleh.
+
+[SPEAKER_02] (24:42 - 24:43)
+Saya hanya butuh data tertentu.
+
+[SPEAKER_02] (24:43 - 24:44)
+Itu ya enggak boleh.
+
+[SPEAKER_02] (24:44 - 24:45)
+Kenapa?
+
+[SPEAKER_02] (24:45 - 24:46)
+Konteksnya apa?
+
+[SPEAKER_02] (24:47 - 24:48)
+Konteks sekolah, sekolah.
+
+[SPEAKER_02] (24:48 - 24:50)
+Sebutkan konteks sekolah.
+
+[SPEAKER_02] (24:50 - 24:58)
+Arah kita sebagai solusi arsitek untuk menggambarkan nanti pemetaan dari konteksnya itu.
+
+[SPEAKER_02] (24:58 - 24:59)
+Kita enggak bisa data tertentu.
+
+[SPEAKER_02] (24:59 - 25:01)
+Kemudian, oh yaudah.
+
+[SPEAKER_02] (25:01 - 25:03)
+Kita tinggal klien kita.
+
+[SPEAKER_02] (25:03 - 25:06)
+Kalau kita tanya, data tertentu maksudnya yang seperti apa?
+
+[SPEAKER_02] (25:07 - 25:08)
+Pasti dia bisa cerita.
+
+[SPEAKER_01] (25:09 - 25:09)
+Nah,
+
+[SPEAKER_02] (25:11 - 25:15)
+Itu adalah pertanyaan lanjutan untuk kita memahami konteks.
+
+[SPEAKER_02] (25:16 - 25:22)
+Jadi capability itu kaitannya seperti tadi, bisnis.
+
+[SPEAKER_02] (25:22 - 25:26)
+Maka bisnis ini kalau bahasa kita konteks.
+
+[SPEAKER_02] (25:26 - 25:29)
+Jadi yang dari tulisan ini, konteks itu.
+
+[SPEAKER_02] (25:34 - 25:38)
+Akademik-akademik, hotel-hotel, rumah sakit-rumah sakit.
+
+[SPEAKER_02] (25:38 - 25:39)
+Itu konteks terlalu.
+
+[SPEAKER_02] (25:39 - 25:40)
+Kita nyebutkan bisnis.
+
+[SPEAKER_02] (25:41 - 25:43)
+Kalau di buku-buku yang nyebutkan pasti bisnis.
+
+[SPEAKER_02] (25:44 - 25:45)
+Maka proses bisnis.
+
+[SPEAKER_02] (25:46 - 25:47)
+Bukan proses konteks, proses bisnis.
+
+[SPEAKER_02] (25:47 - 25:52)
+Karena itu bahasa di area manajemen.
+
+[SPEAKER_02] (25:52 - 25:55)
+Jadi bisnis bukan selalu profit atau apa.
+
+[SPEAKER_02] (25:55 - 25:58)
+Anggolasi non-profit pun nyebutkan bisnis.
+
+[SPEAKER_02] (25:58 - 26:00)
+Nah, sekarang...
+
+[SPEAKER_02] (26:01 - 26:08)
+Coba bikin kalimat ini berapa lama?
+
+[SPEAKER_01] (26:08 - 26:08)
+Ngarang ini.
+
+[SPEAKER_02] (26:31 - 26:36)
+Nah itu cara mengukur kemampuan kapabilitas kita di balik.
+
+[SPEAKER_02] (26:36 - 26:38)
+Nulis kita berapa lama?
+
+[SPEAKER_02] (26:38 - 26:40)
+Mikirnya berapa lama?
+
+[SPEAKER_02] (26:40 - 26:43)
+Bisa saja mikirnya terus baru nulis.
+
+[SPEAKER_02] (26:43 - 26:47)
+Banyak mikirnya.
+
+[SPEAKER_00] (26:47 - 26:50)
+Mikirnya satu jam.
+
+[SPEAKER_02] (26:50 - 26:50)
+Nulisnya?
+
+[SPEAKER_00] (26:50 - 26:56)
+10 jam tidur.
+
+[SPEAKER_02] (26:56 - 26:57)
+Tidurnya sambil mikir.
+
+[SPEAKER_00] (27:06 - 27:15)
+Terima kasih.
+
+[SPEAKER_03] (27:32 - 27:36)
+Kadang-kadang kan bisa jadi salah sasaran pertanyaannya.
+
+[SPEAKER_03] (27:36 - 27:39)
+Kayak tadi kan, contohnya tadi bertanya ke customer langsung.
+
+[SPEAKER_03] (27:40 - 27:46)
+Padahal bisa jadi yang butuhin itu adalah orang yang ingin membuat usaha layanan, membuat layanan.
+
+[SPEAKER_03] (27:47 - 27:50)
+Artinya ada kapabilitas yang belum tertulis.
+
+[SPEAKER_03] (27:51 - 27:53)
+Misalnya kayak kuota manajemen.
+
+[SPEAKER_03] (27:56 - 28:20)
+ini aku bikin layanan yang akan aku deliver ke penggunaan aku aku butuh kuota manajemen supaya kuota manajemen entah kuota storage, entah kuota token segala macem jadi ada kapasitas itu yang harusnya ada di sistem ini bukan itu kita melihat karakteristik stakeholder
+
+[SPEAKER_02] (28:22 - 28:30)
+Jadi ketika sebelum bertanya, kalau saya biasanya di project, misalkan project perusahaan besar ya, itu saya minta tiga user.
+
+[SPEAKER_02] (28:30 - 28:38)
+Manager satu, kalau perlu direktur satu, lalu level manager, lalu level operator tiga.
+
+[SPEAKER_02] (28:39 - 28:44)
+Sehingga kita bisa scanner semua, di-scan semua.
+
+[SPEAKER_02] (28:45 - 28:46)
+Kapabilitasnya dapat semua.
+
+[SPEAKER_02] (28:47 - 28:53)
+Kalau kita salah, orientasi, misalkan kita bikin LMS.
+
+[SPEAKER_02] (28:54 - 28:58)
+Orientasi mahasiswa melihat sama dosen, enggak sama.
+
+[SPEAKER_02] (28:58 - 29:02)
+Tapi orientasi fakultas beda lagi.
+
+[SPEAKER_02] (29:03 - 29:07)
+Maka kita harus bisa melihat bahwa stakeholder seperti apa.
+
+[SPEAKER_02] (29:09 - 29:36)
+ada satu jurnal yang membahas tentang stakeholder itu salah satunya termasuk ini solusionalisi tech management itu bahasan pertama adalah target stakeholdernya harus tahu kemudian dengan Om DC tadi betul karena kalau kita ketemu mereka yang tepat maka kita dapat informasi yang tepat itu dipertimbangkan oleh seorang SA saya ketemu siapa
+
+[SPEAKER_02] (29:38 - 29:39)
+Kecuali kalau sudah expert ya.
+
+[SPEAKER_02] (29:41 - 29:45)
+Kalau SA-nya sudah expert dan kemudian bisa prediksi, tidak apa-apa.
+
+[SPEAKER_02] (29:46 - 29:51)
+Tapi kalau belum, jangan sekali-sekali prediksi.
+
+[SPEAKER_02] (29:51 - 29:52)
+Kalau saya banyak prediksi.
+
+[SPEAKER_02] (29:53 - 29:53)
+Karena apa?
+
+[SPEAKER_02] (29:54 - 29:57)
+Karena saya yakin desain saya bisa saya ubah-ubah dengan saya enaknya seperti tadi.
+
+[SPEAKER_02] (29:57 - 29:59)
+Saya pindah-pindah jalan.
+
+[SPEAKER_02] (30:02 - 30:27)
+jadi gak masalah dia bilang error tunggu ya saya benahi langsung kayak gini tunggu saya benahi langsung tanpa merubah arsitek karena sudah clean code tapi kalau misalnya kita masih pragmatis jangan sekali-kali begitu kita prediksi salah mundurnya banyak kita kehabisan waktu jadi lebih bagus segeranya yang tepat gitu
+
+[SPEAKER_02] (30:29 - 30:35)
+Dan kita tahu, kita tahu pertanyaan kita apa saja, karena kita punya target, nanti kita dapat apa saja.
+
+[SPEAKER_02] (30:36 - 30:40)
+Yang saya cari apa di situ.
+
+[SPEAKER_01] (30:40 - 30:40)
+Itu ya.
+
+[SPEAKER_01] (30:41 - 30:42)
+Itu udah marif ini ya.
+
+[SPEAKER_00] (30:42 - 30:57)
+...
+
+[SPEAKER_00] (31:01 - 31:01)
+Udah ya?
+
+[SPEAKER_02] (31:02 - 31:03)
+Ada lagi yang ditanyakan ini apa?
+
+[SPEAKER_02] (31:04 - 31:05)
+Ini apa ini maksudnya?
+
+[SPEAKER_02] (31:05 - 31:10)
+Statistik warga diperlukan atau tidak?
+
+[SPEAKER_00] (31:10 - 31:22)
+Statistik, apa ini maksudnya?
+
+[SPEAKER_02] (31:22 - 31:23)
+Oh informasi.
+
+[SPEAKER_02] (31:24 - 31:26)
+Statistik.
+
+[SPEAKER_02] (31:26 - 31:26)
+Sampai gini ya.
+
+[SPEAKER_02] (31:27 - 31:30)
+Statistik dashboard.
+
+[SPEAKER_02] (31:30 - 31:36)
+Dasboard, statistik, itu levelnya second.
+
+[SPEAKER_02] (31:36 - 31:38)
+Jadi bisa di-AB-kan dulu.
+
+[SPEAKER_02] (31:38 - 31:41)
+Karena statistik didapat dari kapabilitas.
+
+[SPEAKER_02] (31:44 - 32:10)
+dia akan tambahannya informasi yang penting kababilitasnya utama baru nanti turun tambah fitur statistik boleh nanti di project nya aja ketika di project tambahin disitu supaya statistik gak masuk karena statistik kan setelah semua kababilitas ada baru statistik sama dengan dashboard dashboard kenapa gak dibicarakan disini
+
+[SPEAKER_02] (32:11 - 32:16)
+Karena dashboard itu adalah kumpulan dari kapabilitas.
+
+[SPEAKER_01] (32:18 - 32:18)
+Di dashboard sendiri.
+
+[SPEAKER_02] (32:19 - 32:24)
+Maka kita harus bisa membedakan itu.
+
+[SPEAKER_02] (32:24 - 32:28)
+Langsung saya tutup ya.
+
+[SPEAKER_02] (32:28 - 32:33)
+Kita ketemu minggu depannya dengan materi selanjutnya.

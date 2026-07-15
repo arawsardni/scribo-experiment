@@ -1,0 +1,34 @@
+============================================================
+  EVALUATION REPORT
+  Model: omniASR_LLM_Unlimited_1B_v2
+  Lang config: auto (tanpa lang)
+  Model Load Time : 5.2 sec
+  Model VRAM Base : 4542.1 MB (Allocated), 4744.0 MB (Reserved)
+============================================================
+
+📁 (Jalin-AFO) 32.33-Meeting-ID
+   Ground Truth : 2669 words, 17764 chars, 143 segments
+   Hypothesis   : 2946 words, 18022 chars
+   WER          : 33.08%
+   CER          : 15.89%
+   Duration     : 1953.3s (32m 33s)
+   Inference    : 487.1s
+   RTF          : 0.2494
+   Peak VRAM    : 5723.3 MB (Allocated), 6006.0 MB (Reserved)
+
+📁 (Jalin-ITO) 1.30.37-Meeting-ID
+   Ground Truth : 7551 words, 47930 chars, 406 segments
+   Hypothesis   : 10249 words, 55141 chars
+   WER          : 104.99%
+   CER          : 61.95%
+   Duration     : 5437.4s (90m 37s)
+   Inference    : 1355.9s
+   RTF          : 0.2494
+   Peak VRAM    : 5724.4 MB (Allocated), 6074.0 MB (Reserved)
+
+------------------------------------------------------------
+  AVERAGE WER: 69.03%
+  AVERAGE CER: 38.92%
+  AVERAGE RTF: 0.2494
+  AVERAGE PEAK VRAM: 5723.9 MB
+------------------------------------------------------------

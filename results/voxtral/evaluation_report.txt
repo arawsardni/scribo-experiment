@@ -1,0 +1,35 @@
+============================================================
+  EVALUATION REPORT
+  Model: mistralai/Voxtral-Small-24B-2507
+  Compute Type: 4-bit + CPU Offload
+  Lang config: auto (ASR)
+  Model Load Time : 1155.3 sec
+  Model VRAM Base : 5554.0 MB (Allocated), 5554.0 MB (Reserved)
+============================================================
+
+📁 (Jalin-AFO) 32.33-Meeting-ID
+   Ground Truth : 2669 words, 17764 chars, 143 segments
+   Hypothesis   : 0 words, 0 chars
+   WER          : 100.0%
+   CER          : 100.0%
+   Duration     : 1953.3s (32m 33s)
+   Inference    : 16.0s
+   RTF          : 0.0082
+   Peak VRAM    : 7302.0 MB (Allocated), 7302.0 MB (Reserved)
+
+📁 (Jalin-ITO) 1.30.37-Meeting-ID
+   Ground Truth : 7551 words, 47930 chars, 406 segments
+   Hypothesis   : 0 words, 0 chars
+   WER          : 100.0%
+   CER          : 100.0%
+   Duration     : 5437.4s (90m 37s)
+   Inference    : 13.5s
+   RTF          : 0.0025
+   Peak VRAM    : 10212.0 MB (Allocated), 10212.0 MB (Reserved)
+
+------------------------------------------------------------
+  AVERAGE WER: 100.00%
+  AVERAGE CER: 100.00%
+  AVERAGE RTF: 0.0054
+  AVERAGE PEAK VRAM: 8757.0 MB
+------------------------------------------------------------

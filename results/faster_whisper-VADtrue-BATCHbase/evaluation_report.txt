@@ -1,0 +1,35 @@
+============================================================
+  EVALUATION REPORT
+  Model: faster-whisper-large-v3
+  Compute Type: int8
+  Lang config: auto (multilingual)
+  Model Load Time : 4.3 sec
+  Model VRAM Base : 1928.0 MB (Allocated), 1928.0 MB (Reserved)
+============================================================
+
+📁 (Jalin-AFO) 32.33-Meeting-ID
+   Ground Truth : 2669 words, 17764 chars, 143 segments
+   Hypothesis   : 2617 words, 17513 chars
+   WER          : 12.25%
+   CER          : 6.6%
+   Duration     : 1953.3s (32m 33s)
+   Inference    : 116.9s
+   RTF          : 0.0599
+   Peak VRAM    : 2874.0 MB (Allocated), 2874.0 MB (Reserved)
+
+📁 (Jalin-ITO) 1.30.37-Meeting-ID
+   Ground Truth : 7551 words, 47930 chars, 406 segments
+   Hypothesis   : 7190 words, 44511 chars
+   WER          : 40.74%
+   CER          : 28.04%
+   Duration     : 5437.4s (90m 37s)
+   Inference    : 418.2s
+   RTF          : 0.0769
+   Peak VRAM    : 3066.0 MB (Allocated), 3066.0 MB (Reserved)
+
+------------------------------------------------------------
+  AVERAGE WER: 26.50%
+  AVERAGE CER: 17.32%
+  AVERAGE RTF: 0.0684
+  AVERAGE PEAK VRAM: 2970.0 MB
+------------------------------------------------------------

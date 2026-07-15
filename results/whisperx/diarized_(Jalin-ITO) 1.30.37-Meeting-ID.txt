@@ -1,0 +1,1373 @@
+[SPEAKER_02] (00:06 - 00:10)
+ini dibuat sesuai proyek yang pertama untuk meeting meeting
+
+[SPEAKER_02] (00:39 - 00:52)
+Terima kasih.
+
+[SPEAKER_03] (01:07 - 01:37)
+ini ya peranan saya menyampaikan juga dari si Meeting Toolkit ini kan kemarin tuh ada dua orang ya, saya sama Gauz sekarang sementara kita yang kemarin ini adalah Single Fighter dan Matrix sekarang ikut megang Meeting Toolkit juga untuk membantu progress-nya dia diharapkan lebih cepat
+
+[SPEAKER_02] (01:39 - 01:46)
+apa role masing-masing ada bagian role nya bagaimana?
+
+[SPEAKER_00] (01:47 - 02:05)
+kalau role sendiri mungkin saya banyaknya karena produknya ini kemarin habis migrasi kecah AI nya sama backendnya gitu Pak jadi untuk saya sendiri fokusnya AI sama DevOps nya terus biar sekarang mungkin megang full backendnya gitu buat masih tetap
+
+[SPEAKER_02] (02:10 - 02:10)
+Terima kasih.
+
+[SPEAKER_02] (02:40 - 02:44)
+Ini back-endnya juga sudah back-end.
+
+[SPEAKER_03] (02:44 - 02:53)
+Ya.
+
+[SPEAKER_02] (02:54 - 02:59)
+Mungkin dari back-endnya dulu, sekarang dilengkapkan lagi.
+
+[SPEAKER_02] (02:59 - 03:01)
+Jadi bagian front-endnya apa ya?
+
+[SPEAKER_02] (03:01 - 03:06)
+Kenapa ada kendala atau?
+
+[SPEAKER_02] (03:06 - 03:06)
+Kendala?
+
+[SPEAKER_03] (03:10 - 03:38)
+ini fitur yang update aja dulu ya pak update nya ini sekarang di sisi user bisa ngerecord dari update nya ngerecord dari device langsung nanti nanti akan terkoneksi dengan user flow di rubric kalau misalkan ini dari sisi user ini siapa?
+
+[SPEAKER_02] (03:40 - 04:09)
+pengguna app ini yang mengadakan ini kalau kita buat skenario ini katanya kita skenario kan misalkan kita 2 minggu lagi set up tindak ini terus apa yang dilakukan untuk mulai menggunakan aplikasi user journey nya user bisa menambahkan di tanggal yang dia mau misalkan ini
+
+[SPEAKER_03] (04:10 - 04:36)
+seminggu lagi ya di tanggal 28 bisa-bisa ini ruangannya udah ada dari page angel ini udah connect ke page angel juga dan point-pointnya juga udah ada terus kita bisa pilih yang di kanan atasnya ada book group ini dari agendanya
+
+[SPEAKER_03] (04:41 - 04:57)
+ujian keuangan panggalan ujian keuangan panggalan panggalan panggalan panggalan panggalan panggalan panggalan panggalan panggalan panggalan panggalan panggalan panggalan
+
+[SPEAKER_03] (05:09 - 05:34)
+meeting itu akan muncul di alias link jadi di halaman dashboard ini nanti ketika waktunya sudah dekat dengan meeting ya nanti disini ini akan muncul record audio itu yang connect ke berarti kita bikin yang tidak ada
+
+[SPEAKER_03] (05:50 - 06:03)
+kalau waktunya bersamaan itu ada sudah ada pun seringnya bahkan warna yang dipakai dipakai bersamaan ada yang sudah
+
+[SPEAKER_05] (06:17 - 06:17)
+Dari sekian.
+
+[SPEAKER_02] (06:43 - 07:05)
+capability yang kalian harapkan dari aplikasi ini ke misalkan di banking, pembelian atau transkripting atau apa yang lain-lain prioritas penyediaannya
+
+[SPEAKER_02] (07:07 - 07:36)
+kalau apakah nanti imposisi dari posisi dari aplikasinya itu adalah seperti yang spesifik priority hanya untuk untuk untuk notulensi tool notulensi tool berarti kan meeting menjadi priority setiap atau siapa tapi kalau mau dari awal mulai dari proses booking room penyiapan
+
+[SPEAKER_02] (07:40 - 08:07)
+kan bisa sebetulnya melakukan dengan kalender atau beberapa aplikasi link itu kan tidak hanya cukup pesan tuangan ataupun jadwal termasuk juga notification ke mereka-mereka yang terundang selama ini kalau kita itu kebanyakan
+
+[SPEAKER_02] (08:11 - 08:39)
+saya tadi ajak kreatif guys baru tapi gak masuk ke dalam karakter masing-masing itu kan tentu probability kalau memang tadi fokusnya akan ke semua memastikan kalau orang-orang yang hadir itu memang akan datar dan juga bisa menonjol
+
+[SPEAKER_03] (08:42 - 08:47)
+Nah nanti kalau setelah itu sudah disiapkan berarti apa berikutnya?
+
+[SPEAKER_03] (08:47 - 08:49)
+Perlaksanaan?
+
+[SPEAKER_02] (08:50 - 08:54)
+Lupa reminder ataupun apapun.
+
+[SPEAKER_02] (08:54 - 08:56)
+Itu sudah diperlaksanaan kalau kita bicara seperti ini ya.
+
+[SPEAKER_02] (08:57 - 09:07)
+Berarti kan ada yang ditunjuk apakah ini kemudian kita taruh di NBC yang di depan ini ya.
+
+[SPEAKER_02] (09:16 - 09:44)
+mengakses dan memulai proses meeting sehingga tidak ada proses kalau yang selama ini kan akan lebih kalau kita mikirkan di depan dimana nature itu nantinya akan bisa dibantu di luar soal bahkan kita perlu sampai terlibat siapa yang
+
+[SPEAKER_02] (09:49 - 09:52)
+berdiskusi di dalam pintar sebuah wisata.
+
+[SPEAKER_02] (09:53 - 10:07)
+Saya undangin 10 orang, A, B, C, D. Kemudian dalam diskusi itu, nanti bisa dibacakan, kita bisa menarik.
+
+[SPEAKER_02] (10:15 - 10:38)
+sudah set up maka kita akan punya dana juga siapa saja orang yang terlibat aktif bicara siapa yang tidak kalau kita bicara yang terakhirnya diperjuru mulai dari proses need to be jadwal sampai nanti output dari kegiatan ini
+
+[SPEAKER_02] (10:42 - 11:10)
+untuk sesuai tadi ya setelah quicktip disiapkan aplikasi dijalankan jadi masuk ke modul yang modulnya matahari dashboard nyala sekarang ini sudah siap ini jalan langsung bisa direcamkan
+
+[SPEAKER_03] (11:12 - 11:14)
+ya berarti pendapatannya apa?
+
+[SPEAKER_03] (11:14 - 11:14)
+disimpan?
+
+[SPEAKER_00] (11:43 - 11:53)
+Ini sudah dilihat sampai berapa lama?
+
+[SPEAKER_02] (11:53 - 11:55)
+Kalau kalian punya ada gambar enggak?
+
+[SPEAKER_02] (11:55 - 11:59)
+Sekian menit, itu sekian.
+
+[SPEAKER_03] (12:00 - 12:05)
+Karena kalau dari uploadnya ini, backendnya support kita 500 MB.
+
+[SPEAKER_03] (12:05 - 12:08)
+File-nya 500 MB itu kurang lebih 3 jam lebih.
+
+[SPEAKER_00] (12:11 - 12:14)
+Kita coba tergantung sama ini ya, Pak.
+
+[SPEAKER_00] (12:14 - 12:17)
+Kualitas panggungnya kalian 128 kilobytes per second tuh.
+
+[SPEAKER_02] (12:18 - 12:20)
+Dan saya ingin saya bicara yang kondisi yang sekarang.
+
+[SPEAKER_02] (12:21 - 12:25)
+Yang bisa dilaporkan, yang kondisi sekarang, konfigurasinya dibuat berapa?
+
+[SPEAKER_02] (12:25 - 12:28)
+Berapa ketika BPS atau MBPS?
+
+[SPEAKER_02] (12:28 - 12:28)
+128.
+
+[SPEAKER_02] (12:40 - 12:41)
+500 menit audio.
+
+[SPEAKER_02] (12:41 - 12:47)
+Ini kan direkam, merekam audio doang kan?
+
+[SPEAKER_02] (12:47 - 12:48)
+Iya.
+
+[SPEAKER_02] (12:48 - 12:52)
+Bisa ditambahin lagi, tergantung riset juga.
+
+[SPEAKER_02] (12:53 - 13:02)
+Saya kini dapat info-nya kan adalah, misalkan proses rekaman diri per 5 menitnya itu sekian.
+
+[SPEAKER_02] (13:03 - 13:08)
+Jadi nanti bisa berhitung apakah kemudian storage-nya dibatasi.
+
+[SPEAKER_00] (13:10 - 13:34)
+tentu sehingga mungkin pertamanya bisa agak-agak batas di waktu yang lainnya itu sementara baru coba gak tau ya satu menit gak sampai satu menit coba record dulu ya oh iya ya belum pernah yang panjang-panjang tapi kalau yang misalnya audio gak jadi downloadan gitu 30 menit nanti 50 menit jadi bisa nanti jadi catatan ya di
+
+[SPEAKER_02] (13:41 - 13:51)
+di YouTube-nya, itu untuk, tadi ya, kumpul berapa yang diarokasi untuk merekam.
+
+[SPEAKER_02] (13:51 - 13:58)
+Karena kan juga akan mengaruh kepada banyaknya data yang di-upload.
+
+[SPEAKER_02] (13:59 - 14:01)
+Karena bukan listrik yang di-upload, tapi di-upload.
+
+[SPEAKER_02] (14:01 - 14:05)
+Penting yang di-upload dulu, lalu pilih semua kesehatan itu.
+
+[SPEAKER_02] (14:10 - 14:31)
+yaitu kemudian yang kedua berapa banyak kapasitas yang disiapkan padahal kan proses, walaupun proses upload itu memang tergantung teknik ya atau intinya koneksi dari klien ke server lah, dari server atau para diri juga
+
+[SPEAKER_02] (14:40 - 15:08)
+kan bukan berarti sekarang kan gini kalau saya membuat jurninya selama proses citanidik apakah kemudian misalkan ada jendela nih untuk sebentar apakah kemudian pertamanya itu otomatis out kan gitu ataukah dia tentu ini nanti kalau sudah sampai ke taraf optimasi kan memikirkan bagaimana secara optimal karena
+
+[SPEAKER_02] (15:09 - 15:26)
+diangkatkan dengan string punya complexity tersendiri mekanisme dengan upload disukung juga punya complexity itu ini tapi yang jadi tak datang adalah dengan mekanisme upload yang menjadi pertimbangan saat ini apakah dia full string yang meletak?
+
+[SPEAKER_02] (15:28 - 15:31)
+apakah dia informasi yang belum menjadi perhatian user?
+
+[SPEAKER_02] (15:31 - 15:37)
+kalau misalkan dia tidak sadar terlalu lama
+
+[SPEAKER_02] (15:38 - 15:42)
+Upload-nya bisa jadi lebih, kemudiannya lama kan gitu.
+
+[SPEAKER_02] (15:42 - 15:48)
+Kalau kemudian itu, Bapak nih, cuma di-click aja, nanti seluruhnya akan berjalan di background saya.
+
+[SPEAKER_02] (15:49 - 15:51)
+Gini, gini.
+
+[SPEAKER_02] (15:51 - 16:00)
+Ini kan kalau, enggak kan enggak langsung jadi recording-nya, untuk berapa saat, tapi kan link-nya bisa langsung kita publikan.
+
+[SPEAKER_02] (16:00 - 16:06)
+Kalau kemudian selesai, selesai upload, langsung akan begitu.
+
+[SPEAKER_02] (16:08 - 16:36)
+ini kan juga bisa jadi kita memposisikan walaupun dia kontrolnya gak harus semuanya atau menjadi tanggung jawabnya kuat itu kan seperti yang sudah saya sampaikan teman-teman itu juga akan menjadi testernya juga internal testing, oh ini saya juri membuka aplikasi ini kira-kira dapat testing apa ini kita bisa di interaksi nanti
+
+[SPEAKER_02] (16:38 - 16:57)
+memiliki keluarga sekalian ada experience paling tidak secara kalau kalian merasa itu nyaman kemungkinan di sisi pengguna kan sudah lebih nyaman karena kan kita juga punya experience gimana meeting yang oke
+
+[SPEAKER_02] (17:08 - 17:11)
+recording, itu maksudnya dari diri ya?
+
+[SPEAKER_03] (17:11 - 17:12)
+itu di stock, masuk ke situ.
+
+[SPEAKER_02] (17:13 - 17:14)
+ini bisa untuk house juga.
+
+[SPEAKER_03] (17:14 - 17:17)
+kalau di stock, otak-otaknya langsung ke hardware.
+
+[SPEAKER_02] (17:18 - 17:23)
+jadi ini semacam kumpulan regulatory kamarnya.
+
+[SPEAKER_02] (17:23 - 17:31)
+dan maksudnya bisa juga untuk tanpa card.
+
+[SPEAKER_02] (17:32 - 17:34)
+kalau itu fungsi dari diri.
+
+[SPEAKER_04] (17:34 - 17:34)
+bisa nandanya.
+
+[SPEAKER_04] (17:36 - 17:43)
+ya lagi nungguin itu bisa bisa nungguin kalau kalian tujuannya apa?
+
+[SPEAKER_02] (17:43 - 17:44)
+artanya ini buat apa?
+
+[SPEAKER_02] (17:44 - 17:46)
+komisi yang kayak gimana gitu?
+
+[SPEAKER_03] (17:46 - 17:50)
+kalau meetingnya udah terlalu udah ada ya?
+
+[SPEAKER_03] (17:51 - 18:05)
+ya kenalan yang gak pake aplikasi ini jadi mau report atau dia dari meetingnya dari video meeting apa diunput jadi gak meeting 10 tit lagi ya oke buat yang
+
+[SPEAKER_02] (18:05 - 18:15)
+setiap reliability yang ditawarkan oleh aplikasi itu kan punya tujuan ini bakal kalau ini dalam ekosistemnya meeting berarti kan hubungannya dengan meeting end
+
+[SPEAKER_02] (18:31 - 18:59)
+kalau misalkan kalian siap-siap, ini bisa kok semuanya, kalau model ini tetap, berarti jika lagi ini kita tidak bisa jadi semacam song untuk teks itu, audio untuk teks kan jadi begitu maksud saya setiap apa yang kita lakukan itu kan kalau siap-siap siapkan itu ada destilikasinya itu itu apa oh ini ada pak, nanti bisa dipakai untuk ini
+
+[SPEAKER_02] (19:00 - 19:02)
+Buat apa gitu untuk user?
+
+[SPEAKER_02] (19:02 - 19:11)
+Maksud saya ya, default kalian kan akan lebih fokus pada yang memang diinginkan ada atau prioritas ada.
+
+[SPEAKER_02] (19:14 - 19:20)
+Untuk top-out mungkin bisa lah Pak ini nanti karena sudah tidak ada integrasi dari nanti.
+
+[SPEAKER_02] (19:21 - 19:28)
+Atau misalkan arahannya adalah untuk meeting yang dilakukan lewat domain misalnya.
+
+[SPEAKER_02] (19:28 - 19:29)
+Ngerti kan?
+
+[SPEAKER_02] (19:30 - 19:56)
+masih orientasi di meeting juga nah untuk yang seperti itu berarti bagaimana kita membuat arti bahwa yang akan di proses hanya hasil meeting aja apakah kemudian ada teman-teman harus menyertakan kautan informasi recordingnya berarti kan gak perlu upload yang seperti itu maksud saya yang perlu di kembali lagi kalau kalian mau posisikan sebagai user
+
+[SPEAKER_02] (19:58 - 20:25)
+buat temen-temen yang lain ya makanya ini bukan taruh jawab-jawab aja katanya dia mikirin maksudnya dia kan udah di dalam posisi ini usernya apa ya user saya begini aja jadi gitu ya tapi maksud saya bisa lebih kritis juga saya rasa anda bisa apapun gak selesai di magang sekarang paling tidak kalian juga punya roadmap ini yang kita sudah kerjakan ini yang betul jadi gak harus mikirin lah ini gak pernah paling berarti gak selesai-selesai ya
+
+[SPEAKER_02] (20:29 - 20:56)
+mungkinnya ya bagaimana kalian develop sesuatu yang yang itu jadi masterpiece kalau untuk pesana itu nantinya butuh butuh waktu dan seterusnya paling tidak kan worth it sekarang saya kami baru siapkan yang ini aja tapi nanti ke depan bisa dekatkan ini jadi apa ini ya nanti kalau kita menggarangkan kayaknya bisa menunjukkan
+
+[SPEAKER_02] (20:57 - 21:00)
+Saya ingin meeting kultif yang seperti ini.
+
+[SPEAKER_02] (21:02 - 21:03)
+Tidak hanya reaktif saja.
+
+[SPEAKER_02] (21:04 - 21:08)
+Saya asumsikan drop ini untuk meeting-meeting yang dilakukan di luar sistem.
+
+[SPEAKER_02] (21:25 - 21:54)
+jika publikasi perhatikan gimana cara membatasi bahwa ini adalah meeting ataupun ini di staff sehingga apa yang itu keciriannya itu masih belum keluar sebagai suatu aplikasi yang obyek seperti itu aja nah oke oke nah yang menarik adalah begini menurut saya
+
+[SPEAKER_02] (21:55 - 22:16)
+karena rekamannya itu sebenarnya sudah jelas, ini rekaman untuk meeting yang mana karena ini adalah aplikasi meeting dari awal kita set up jadwal sampai proses meeting, maka adalah metadata repository nya maksudnya juga akan memuat ini rekaman pada meeting yang mana sehingga pada saat ini kita bisa tahu ini
+
+[SPEAKER_02] (22:19 - 22:48)
+nanti pun akan ditambahkan dengan metadata dari masyarakat kejadian RTI nya ada sekian nih yang atau membahas sampah saja untuk proses hasil bukan summary ya tapi properti rekamannya ada yang dipisih sendiri dari proses setting nya yang kita set up di awal tadi
+
+[SPEAKER_02] (22:49 - 22:59)
+Ada juga yang itu metadatanya di-generate, misalkan AI dapat berhasil mengidentifikasi sekian orang yang terlibat hukum sampai orang-orangnya.
+
+[SPEAKER_02] (23:00 - 23:08)
+Apapun topik yang dibahas, topik extraction-nya, misal juga seperti itu.
+
+[SPEAKER_02] (23:08 - 23:14)
+Itu tentu bisa ditambahkan nanti setelah processing-nya hukum dilakukan.
+
+[SPEAKER_02] (23:14 - 23:18)
+Dan itu enggak harus di-interview juga, tim secara asinkron.
+
+[SPEAKER_02] (23:19 - 23:26)
+Bisa dikirim ke AI-nya, selesai perlu dimasukkan ke masing-masing.
+
+[SPEAKER_02] (23:26 - 23:30)
+Sehingga fungsi rekaman itu tidak terlihat sebagai suatu file.
+
+[SPEAKER_02] (23:30 - 23:34)
+Tetapi suatu aktivitas meeting-nya.
+
+[SPEAKER_02] (23:36 - 23:39)
+Bukan hanya rekamannya.
+
+[SPEAKER_02] (23:39 - 23:41)
+Jadi berarti aktivitas meeting.
+
+[SPEAKER_02] (23:41 - 23:45)
+Aktivitas meeting ini, fungsi rekamannya termasuk siapa saja yang
+
+[SPEAKER_02] (23:49 - 23:56)
+nah kemudian dari hasil setelah upload ya sudah berhasil itu akan muncul sebagai atasnya
+
+[SPEAKER_02] (24:19 - 24:20)
+Ayo lihat.
+
+[SPEAKER_02] (24:20 - 24:29)
+Jadi, Beko ini baru tadi pagi, jadi kita siar tadi eksistensinya.
+
+[SPEAKER_03] (24:29 - 24:30)
+Jadi, itu sempurna.
+
+[SPEAKER_02] (24:55 - 25:01)
+ini dari aktivitasnya mana baru muncul musiknya?
+
+[SPEAKER_02] (25:02 - 25:05)
+setelah meeting tadi ya?
+
+[SPEAKER_03] (25:05 - 25:13)
+iya setelah upload masuk ke meeting registry nanti ada transkripsi nanti setelah upload nanti dibawa ke sini?
+
+[SPEAKER_03] (25:14 - 25:16)
+atau masuk ke disk?
+
+[SPEAKER_00] (25:16 - 25:19)
+langsung dibawa ke disk
+
+[SPEAKER_00] (25:21 - 25:30)
+Jadi di bagian projection sekarang aja lumayan-lumayan krimis gitu.
+
+[SPEAKER_03] (25:30 - 25:45)
+Bapak nanti yang kaya meeting analytics itu tadi misalkan user per deteksi berapa banyak dia ngomong, terus berapa?
+
+[SPEAKER_03] (25:46 - 25:49)
+Bapak sudah ada
+
+[SPEAKER_03] (25:50 - 26:18)
+gambarannya cuma belum terklaim, belum kita research lagi mau kayak gimana tampilannya, cara kerjanya jadi sementara itu pun aku akan transcribe sama yang summarize dari meeting yang di-upload, dari file yang di-upload mungkin Pak sudah sudah berapa processing ini berapa lama?
+
+[SPEAKER_02] (26:19 - 26:46)
+bentuk rekaman sekian berapa lama ini modelnya juga terubah-terubang jadi ini baru yang itu harus ada tadi saya pakai ini ini kayak tabel tabel eksperimennya lah kata kalian buat sampai berapa kali yang sama juga karena punya alat korea ini harus kualitanya tidak
+
+[SPEAKER_02] (26:46 - 26:47)
+Berapa lama?
+
+[SPEAKER_02] (26:47 - 26:48)
+Eh, berapa lama?
+
+[SPEAKER_02] (26:48 - 26:49)
+Kalau bilang model ini, sekian, Pak.
+
+[SPEAKER_02] (26:50 - 26:55)
+Kalau model ini, sekian, itu jelas.
+
+[SPEAKER_02] (26:55 - 27:06)
+Jadi yang membiasakan untuk melaporkan itu besok datang.
+
+[SPEAKER_02] (27:09 - 27:10)
+Dan yang pakai kira-kira lagi.
+
+[SPEAKER_02] (27:11 - 27:13)
+Kira-kira sekian, Pak.
+
+[SPEAKER_02] (27:14 - 27:43)
+kita lakukan beberapa setting yang terakhir untuk menguji, memastikan apa yang tidak bisa usul, itu kita lakukan arahnya mana-mana kalau misalnya terlalu normal, misalnya apa yang bisa lukui itu bagian seperti itu perlu dibikinkan juga apakah kamu biarkan
+
+[SPEAKER_02] (27:44 - 27:50)
+Oh ada yang bukan, bahkan ada dibuatkan, ada unification apa.
+
+[SPEAKER_02] (27:50 - 27:52)
+Tapi maksudnya ada.
+
+[SPEAKER_02] (27:53 - 28:01)
+Kenapa kemudian waktu itu sudah biasa, kemudian sampai ke penggunaan ini.
+
+[SPEAKER_02] (28:01 - 28:04)
+Kenapa-napa itu proses yang dilakukan.
+
+[SPEAKER_02] (28:05 - 28:11)
+Ini bukan jauh lagi kita, si penggunanya nunggu prosesnya selesai.
+
+[SPEAKER_02] (28:12 - 28:13)
+Pengen ditunggu gitu.
+
+[SPEAKER_02] (28:13 - 28:16)
+Bisa dia gak kabar-kabar, gak bisa ngapa-ngapain, panggilan ngapain lah.
+
+[SPEAKER_02] (28:16 - 28:22)
+Atau ada informasi misalkan, oh rekaman anda baru selesain ya, sekian.
+
+[SPEAKER_02] (28:22 - 28:24)
+Sudah dia bisa melakukan yang lain gitu loh.
+
+[SPEAKER_02] (28:25 - 28:28)
+Dia baru back-end lagi ke indikasinya setelah sekian.
+
+[SPEAKER_02] (28:28 - 28:41)
+Kembali lagi, ini kan kalian walaupun di awal adalah sebagai AINP.
+
+[SPEAKER_02] (28:43 - 28:52)
+developer, tapi experience-nya dia ingin dapat, baru-baru dia juga tahu bahwa menyiapkan kontraksi saat itu hanya sekedar memperoleh.
+
+[SPEAKER_02] (28:55 - 28:58)
+Harus bisa bagaimana yang kalian hasilkan.
+
+[SPEAKER_02] (28:58 - 28:59)
+Bisa diperhatikan.
+
+[SPEAKER_02] (28:59 - 29:02)
+Padahal ini kan user perspective yang menjadi.
+
+[SPEAKER_02] (29:02 - 29:03)
+Terima kasih.
+
+[SPEAKER_02] (29:14 - 29:22)
+oke kemarin saya lihat ini ya masing-masing gimana agar speaker itu bisa jadi orang kira-kira butuh apa?
+
+[SPEAKER_02] (29:22 - 29:29)
+oh yang nanti rekan-rekan kata bisa dia bisa kalau mau ini itu butuh apa?
+
+[SPEAKER_00] (29:29 - 29:32)
+kalau mau di SNA apa gitu Pak?
+
+[SPEAKER_02] (29:32 - 29:40)
+tapi ya gak butuh lagi speaker persoal-persoal kan menariknya kan begitu deh nah kalau misalnya itu butuh apa?
+
+[SPEAKER_02] (29:44 - 29:46)
+Atau tinggal di flip-flop doang?
+
+[SPEAKER_00] (29:48 - 29:54)
+Kalau mau langsung open aja beda-beda gitu, beda-beda.. Beda-beda.. Gimana ya?
+
+[SPEAKER_00] (29:54 - 29:54)
+Jempolnya?
+
+[SPEAKER_04] (29:55 - 29:55)
+Iya.
+
+[SPEAKER_02] (29:55 - 29:56)
+Jangan-jangan.
+
+[SPEAKER_02] (29:56 - 30:08)
+Sama kayak kita di HP lah, atau di aplikasi untuk AI untuk citerin voice kan gitu.
+
+[SPEAKER_03] (30:09 - 30:10)
+Tekan suara Anda dulu.
+
+[SPEAKER_02] (30:10 - 30:13)
+Kan gitu kan. Berarti kan ada..
+
+[SPEAKER_02] (30:14 - 30:42)
+ada bagian di dalam Google Homepad berarti saya perlu dapat rekaman suara dari masing-masing orang dulu itu jadi predefined atau pre disini ada syaratnya lah bahwa setiap user yang akan menggunakan dipinta untuk membacakan atau membuat rekaman dulu nah ini kan bisa kan untuk apa dia sedang ngomong hai atau apa ya cukup atau mungkin dipandu
+
+[SPEAKER_02] (30:44 - 30:45)
+Ini silahkan dibaca.
+
+[SPEAKER_02] (30:45 - 30:58)
+Ada teks yang dia harus baca, kan dalam teks itu dia juga dikontribusikan lepas sehingga pengucapannya, pronuncationnya bisa di-generate dari situ.
+
+[SPEAKER_02] (30:58 - 31:06)
+Nah, lagi itu kan bisa di, ya Pak Bapak, saya disuruh rekaman ini untuk mengidentifikasi orang-orang yang berpikir-pikir.
+
+[SPEAKER_02] (31:12 - 31:32)
+lalu setelah terdapat berarti kan ada pengecekan simulasi polisnya lah kayaknya gitu kan kemarin saya lihat ada per senternya
+
+[SPEAKER_02] (31:40 - 31:41)
+Terima kasih telah menonton.
+
+[SPEAKER_03] (32:11 - 32:19)
+kalau ternyata ini sebenarnya punya speaker lain gitu ya jadi bisa langsung pilihan editing kalau bisa lihat sih mempunyainya mohon langsung
+
+[SPEAKER_02] (33:01 - 33:02)
+tetep gua ada dimana?
+
+[SPEAKER_05] (33:02 - 33:03)
+apa?
+
+[SPEAKER_05] (33:04 - 33:09)
+ada yang jatuh ga ya tadi yang ngomong-ngomong?
+
+[SPEAKER_02] (33:09 - 33:31)
+di bawah pak dan di sekalian di bawah oh disitu namanya disitu di bawahnya oh dibuat begitu asal konsisten aja gak apa-apa bacanya nyampe nyampe dong
+
+[SPEAKER_05] (33:40 - 33:40)
+Terima kasih.
+
+[SPEAKER_03] (34:11 - 34:24)
+ini bisa ditampilin disini kalau dari e-depoknya tadi bisa dipakai dari antara lain kaitannya dengan sekarang sih masih
+
+[SPEAKER_00] (34:41 - 35:08)
+teman-teman jadi udah misalnya ada ide apa atau masalah apa gitu udah dimaksudkan semua arah kerja dari semua di tim sebenernya udah jelas kan jadi udah pikirannya aman kalo buat bonding yang AI sama DevOps ya karena ada teman-teman juga sama DevOpsian jadi
+
+[SPEAKER_00] (35:09 - 35:20)
+Udah bisa juga buat deploy-nya udah gak ada masalah buat deploy platform-nya di GPU, di CPU GPU, atau di DevOps-nya juga.
+
+[SPEAKER_00] (35:20 - 35:22)
+Jadi, jauh ini masih aman-aman.
+
+[SPEAKER_02] (35:23 - 35:28)
+Ada gak yang masih lebih berjaya dari cluster yang kita sudah bahas?
+
+[SPEAKER_00] (35:28 - 35:34)
+Kalau dari AI sendiri, gak ada juga.
+
+[SPEAKER_00] (35:34 - 35:35)
+Udah agak kesay.
+
+[SPEAKER_00] (35:35 - 35:38)
+Kalau dari backend mungkin, Ian bisa jelasin.
+
+[SPEAKER_05] (35:40 - 35:49)
+Kemarin itu kepikirannya dari yang channel ini bisa dipikirkan semacam terkategori gitu.
+
+[SPEAKER_05] (35:50 - 35:51)
+Jadi user itu bisa masukkan.
+
+[SPEAKER_05] (35:52 - 35:55)
+Misal meetingnya ini tentang interview.
+
+[SPEAKER_05] (35:55 - 35:59)
+Jadi interview kan mungkin butuh pertanyaannya ada apa aja.
+
+[SPEAKER_05] (36:00 - 36:01)
+Terus nanti bisa dikirim.
+
+[SPEAKER_05] (36:01 - 36:07)
+Jadi nanti hasil meeting interviewnya itu bisa otomatis dibikin laporan dari AIU.
+
+[SPEAKER_05] (36:09 - 36:19)
+Misal ada pertanyaan, terus ada jawabannya, itu yang diotomatis bisa dibuat.
+
+[SPEAKER_05] (36:19 - 36:27)
+Terus kalau dari informasi, karena tadi juga sudah menambahkan CRUD-nya.
+
+[SPEAKER_04] (36:27 - 36:30)
+Yang dimaksudkan ekonomi itu gimana?
+
+[SPEAKER_05] (36:40 - 36:57)
+bukan topik berarti misalkan gini ada meeting, meeting kita mingguan ya terus apa yang di kalau misalnya meeting mingguan kan biasanya yang dipresentasikan itu ada progress, ada kendala
+
+[SPEAKER_05] (36:59 - 37:25)
+sampai to do list terlebahnya dan itu mungkin bisa di bikin input kan sendiri jadi nanti AI nya itu bisa memproses otomatis gitu kalau ini kan masih general pak sendirinya jadi itu naik seperti sendiri sama key point nya kalau misal buat seperti itu nanti bisa lokalensinya itu otomatis didorong jadi progression apa, generanya apa, to do list nya apa itu kan oh iya itu iya bisa maksudnya
+
+[SPEAKER_02] (37:26 - 37:56)
+ada pertama yang perlu dilakukan kan awal mesti dari voice jadi text dulu kan kita script lah kemudian ada kebutuhan untuk merisalang merisalangnya itu bisa sesuai konteks kalau ini meetingnya adalah meeting laporan sebuah konteksnya adalah ada progress ada
+
+[SPEAKER_02] (37:57 - 38:00)
+Apa itu feedback?
+
+[SPEAKER_02] (38:01 - 38:02)
+Pobesnya apa?
+
+[SPEAKER_02] (38:02 - 38:06)
+Atau mungkin bisa ditutupi sampai ke laporan pada projeknya.
+
+[SPEAKER_02] (38:09 - 38:15)
+Ini kan lebih kepada bagaimana laporan itu secara terstruktur disusun.
+
+[SPEAKER_02] (38:18 - 38:21)
+Konteks untuk meeting mingguan.
+
+[SPEAKER_02] (38:22 - 38:25)
+Struktur yang dikeluarkan laporannya seperti ini.
+
+[SPEAKER_02] (38:27 - 38:53)
+nanti kalau untuk tadi ngomong contohkan apa itu interview bisa jadi susunannya mengikuti apa yang diminta teman-teman ARD tapi ini kan sebetulnya yang di generate berdasarkan transfer dari tahapan berikutnya jadi gak langsung juga dalam program
+
+[SPEAKER_02] (38:54 - 39:22)
+itu memang baiknya struktur ini dibapukan artinya jadi standar sehingga kalau untuk format laporan untuk meeting kali mingguan oh jadi laporan seperti ini untuk yang toko lagi ke review bentuknya seperti ini kalau meetingnya adalah meeting dengan pihak eksternal misalkan
+
+[SPEAKER_02] (39:23 - 39:41)
+di laporannya akan seperti ini kan jadi sesuai laporan yang dihasilkan atau visual yang dihasilkan bisa menyesuaikan dengan public tax meeting yang dimaksud dengan kategori tadi
+
+[SPEAKER_02] (39:51 - 40:21)
+ya balik lagi kan nanti perlu dibuji juga pada point meetingnya itu kan kegiatan kalian kan disini kan butuh data set jadi gak nah data set itu belum bisa di create harus kalian meeting-meeting dulu baru bikin meeting apa terus setahun ini saya coba untuk jenisnya nih pak maka disimulasi ini karena kita butuh data set maka kalian coba generate
+
+[SPEAKER_02] (40:22 - 40:23)
+datanya.
+
+[SPEAKER_02] (40:26 - 40:28)
+Generate-nya bukan kemudian generate ini ya.
+
+[SPEAKER_02] (40:28 - 40:32)
+Maksudnya ya dibuat aktivitinya alat-alat.
+
+[SPEAKER_02] (40:34 - 40:37)
+Merekaman tiap hari, tiang daily, merekam juga.
+
+[SPEAKER_02] (40:37 - 40:39)
+Merekaman, protesnya apa, sedikit lagi.
+
+[SPEAKER_02] (40:39 - 40:46)
+Sehingga semakin banyak data set-nya, saya rasa kan akan lebih memperkaya ininya juga.
+
+[SPEAKER_02] (40:47 - 40:50)
+Apa yang nanti dia, apakah dia konsisten, mau bilang kan begitu ya.
+
+[SPEAKER_02] (40:53 - 41:21)
+yang kita mau uji juga itu adalah konsistensi outputnya selain akurasi ini nah untuk itu kan memang butuh data jadi jangan menjalankan build dari data pokoknya ini alokasikan waktu untuk penyiapan data-data kita atau minta teman-teman kan kebetulan kok saya rasa beberapa di Indonesia ada yang
+
+[SPEAKER_02] (41:22 - 41:48)
+merekam ya, itu bisa coba dilakukan konfirmasi gitu bisa lewat mas Nuno untuk misalkan minta anggaran, mas Nuno saya minta jadwal teman-teman mungkin ada rekaman apa, kami juga tolong di-share juga ya ini jangan dibuat anggur Nuno, itu jadi buruk terus jadi buruk
+
+[SPEAKER_02] (41:51 - 41:52)
+Gak apa dimintain dan doa.
+
+[SPEAKER_02] (41:53 - 42:00)
+Saya rasa telur-telur mengandalkan DOB itu kan sebagai data juga maksud saya.
+
+[SPEAKER_02] (42:00 - 42:15)
+Sehingga ini data yang kita punya itu menjadi memperkaya fitur yang nanti akan bisa ditutup.
+
+[SPEAKER_02] (42:15 - 42:16)
+Oke, berarti ya.
+
+[SPEAKER_02] (42:22 - 42:22)
+Terima kasih.
+
+[SPEAKER_00] (42:53 - 43:01)
+Contoh misalnya, pakai nari yang tampak seperti apa.
+
+[SPEAKER_02] (43:01 - 43:06)
+Kalau kita mengontrol angin, kita tidak lompat-lompat.
+
+[SPEAKER_02] (43:07 - 43:08)
+Alu lain tidak jelas.
+
+[SPEAKER_02] (43:09 - 43:15)
+Jadi ketika kita mau di buka, itu benar-benar nari yang tampak seperti apa.
+
+[SPEAKER_02] (43:15 - 43:16)
+Bisa mengalir.
+
+[SPEAKER_03] (43:27 - 43:31)
+kita bisa memilahi ini masuk ke portal
+
+[SPEAKER_00] (43:54 - 43:57)
+Atau ini hanya tambahan-tambahan.
+
+[SPEAKER_03] (43:58 - 44:01)
+Seperti yang kita pada saat kita memulai perjalanan itu juga.
+
+[SPEAKER_02] (44:02 - 44:04)
+Gak semua, maksudnya gak semua.
+
+[SPEAKER_03] (44:04 - 44:06)
+Begitu harus, menurut saya, harus.
+
+[SPEAKER_02] (44:06 - 44:12)
+Jadi, kita bikin itu, kita harus tahu nih.
+
+[SPEAKER_02] (44:12 - 44:17)
+Yang itu yang main apa, bikin perjalanan itu yang mana.
+
+[SPEAKER_02] (44:21 - 44:26)
+Jangan sampai kita menjawabkan yang terikil-tikil lagi, yang inti makhluk belum terjadi.
+
+[SPEAKER_02] (44:30 - 44:30)
+Kerestrike nanti.
+
+[SPEAKER_02] (44:30 - 44:33)
+Ketika kerestrike, pokoknya malah tidak terjadi.
+
+[SPEAKER_02] (44:34 - 44:37)
+Jadi setelah kerestrike, tanah matang lalu kerestrike.
+
+[SPEAKER_02] (44:37 - 44:44)
+Tergandingan fitur inti, tak setelah daripada kamu menjawab fitur, tak setelah anak-anak semua menjawab fitur.
+
+[SPEAKER_02] (44:44 - 44:51)
+Jangan jadi kayak, ya minggu kemudian kita akan menjawab fitur.
+
+[SPEAKER_03] (44:52 - 44:56)
+Mungkin itu dengan pintar tambahan.
+
+[SPEAKER_02] (44:56 - 44:59)
+Itu yang pentingnya.
+
+[SPEAKER_02] (45:00 - 45:03)
+Orang miting emang harus selalu pakai rumput, kan enggak?
+
+[SPEAKER_02] (45:03 - 45:03)
+Opsional kan?
+
+[SPEAKER_02] (45:06 - 45:09)
+Maka kulitnya selesai dibikin miting dulu, baru.
+
+[SPEAKER_02] (45:09 - 45:14)
+Kalau misalnya ada ketubuh itu, kita tambahkan.
+
+[SPEAKER_02] (45:18 - 45:20)
+Ketika kita bikin miting, apa sih yang penting?
+
+[SPEAKER_02] (45:22 - 45:44)
+selain informasi acaranya kapan, atau acara-acaranya persoalannya siapa, ada agendanya apa, ini, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu, itu,
+
+[SPEAKER_02] (45:56 - 45:58)
+jadi kita bisa menganggap
+
+[SPEAKER_02] (46:21 - 46:44)
+objek ini, produk ini bukan kursi secara teknis semua, psikologinya adalah teknologi jadi nanti kita tetap bahwa mungkin di tahap awal kita pakai cara yang agak menonjol, misalnya yang tadi kakak yang mengganti speaker oke di tahap awal mungkin info untuk hanya sekedar mengganti, pilih saja nanti selanjutnya baru lihat tadi kejadian pertama, mungkin datang ke belakang
+
+[SPEAKER_02] (46:48 - 47:06)
+jadi setelah ada penghidupan, kalau kita terprioritkan, maka yang diperoleh juga kita menjalankan setiap 1-2 bulan yang nanti dari ketika kita dapat pilihan-pilihan itu, sudah bisa atau tidak kita harus mengurusin untuk menyelesaikan itu ini, kira-kira butuh waktu berapa lama sih?
+
+[SPEAKER_02] (47:07 - 47:13)
+estimasinya apakah bisa diselesaikan di 1 minggu, 2 minggu?
+
+[SPEAKER_02] (47:16 - 47:18)
+kalau terlalu besar, mungkin harus kita kecilkan dulu
+
+[SPEAKER_02] (47:18 - 47:36)
+Saya enak juga, perjalanannya juga enak.
+
+[SPEAKER_03] (47:37 - 47:47)
+Karena apapun perjalanan kita, itu bisa jadi di tengah-tengah itu akan kesel seperti ini.
+
+[SPEAKER_02] (48:03 - 48:10)
+Terima kasih.
+
+[SPEAKER_04] (48:31 - 48:32)
+Terima kasih.
+
+[SPEAKER_04] (49:01 - 49:15)
+Nah kalau begitu dulu kan dia termasuk pegang chat biasa, jadi chat metrografic, chat metrografic, disini atas alamat game juga, kami untuk memasuki baru, itu bisa menjadi web dashboard.
+
+[SPEAKER_04] (49:16 - 49:18)
+Jadi ini untuk penonton.
+
+[SPEAKER_04] (49:22 - 49:31)
+Saya rasa sudah gampang dari segi defaultnya, jadi bisa di-match-up di sini, tapi di sini ada meter garis.
+
+[SPEAKER_04] (49:31 - 49:42)
+Jadi, user itu, ini kan ceklasan, jadi setelah user sudah login, maka dia bisa nge-check apapun, dia bisa membuat transportasi.
+
+[SPEAKER_04] (49:42 - 49:47)
+Coba saya tunjukkan dulu, defaultnya itu tadi di awal login, di sini, untuk...
+
+[SPEAKER_04] (49:48 - 50:03)
+ada perubahan dari segi autentikasinya ini sudah bisa menggunakan link metabase secara langsung jadi bisa connect ke metabase apapun sudah bisa customize langsung di program ini, coba kita lihat dulu metabase rl, metabase username dan metabase password
+
+[SPEAKER_04] (50:17 - 50:45)
+maksudnya disini saya buat super situ dashboard jadi disini, ini dashboard itu awalnya platform kita tuh bisa membahas platform baru berdasarkan apa yang ada di dalam database berarti tersebut juga dan ini untuk seleksinya, maksudnya ini untuk memilih apa kaya fitur-fituran ini kan itu sudah bisa dinamis lagi
+
+[SPEAKER_04] (50:47 - 51:15)
+langsung dari VPN supaya dia benar-benar bisa disesuaikan untuk semua link atau database dari kita disini disini contohnya kita bisa milih taruh mana yang mau ditampilkan kalau kita bisa pilih metrik dan dimensinya apa maksudnya tombol X, Y itu apa saja gitu kita bisa pilih fisis visualisasi mengontrolkan dari satu file terpenggakkan table waktu gimana dan kita bisa aja dengan menurut guide
+
+[SPEAKER_04] (51:19 - 51:23)
+Oke, sekarang kita coba kita coba kita coba kita coba kita coba
+
+[SPEAKER_04] (51:44 - 51:51)
+Nah, disini bisa langsung di-share, berupa link dari desktop sendiri bisa di-share juga ke WhatsApp, Telegram, dan ini coba tukar test.
+
+[SPEAKER_04] (51:51 - 51:58)
+Ini dari konten, mungkin ada 6-7 saja, dan ini sebenarnya dari desktop.
+
+[SPEAKER_04] (51:58 - 52:04)
+Itu untuk video utama.
+
+[SPEAKER_04] (52:13 - 52:42)
+lalu untuk tipe-tipe apa yang sudah kita kerjakan dulu kami sudah melalui makhluk autentikasi jadi setelah melakukan itu, setelah BN kami sudah menyebabkan autentikasi dari email base yang awalnya email dan password itu menjadi API team base jadi ini nanti bisa di-share ke depan luar vc agent hub dimana nanti agent hub bisa melakukan service yang berbeda-beda dan nanti login itu bisa menggunakan
+
+[SPEAKER_04] (52:46 - 53:02)
+isikan saya juga untuk menjelaskan yang ini, flow system ini isi data jadwal, jadi terbagi menjadi nv layer, jadi program manager bisa masuk dalam website komputernya itu, disologi dulu dengan nilai token dan memasukkan koneksi ke database nya
+
+[SPEAKER_04] (53:06 - 53:33)
+lalu disini nanti itu mau dicek untuk flow secara kasarannya itu bisa meminti input lalu PA itu bisa mengkaritikasi atau saja yang mau ditampilkan dari setidaknya memilih apa saja, kayak kolom berapa, misalnya kayak apa jualan, kalau beli 25 gitu nanti kalau PA sudah jelas maka akan jadi becak nih nah nanti disini kan bersifat nyata perbedaan itu adalah kalau di mode cek itu masih belum bisa dicek
+
+[SPEAKER_04] (53:35 - 54:03)
+grafik yang ada di jilid di mode chat itu masih belum di silenciar jadi hanya sekadar worthwhile turning aja, dengan data-data apa aja yang mempunyai kekuatan gitu nah, lalu, ada mode kedua, yaitu mode builder jadi kalau di map grafis tersebut lagi, yang ada di chat ini disini, yang lebih tersebut, seperti yang tadi sudah saya dengarkan itu
+
+[SPEAKER_04] (54:05 - 54:12)
+Ada bisa me-data, me-detail workbook, me-workbooknya seperti apa, di pecah, di fill, hingga generate chart.
+
+[SPEAKER_04] (54:12 - 54:15)
+Dan bisa dilihat dan bisa di-share juga as program.
+
+[SPEAKER_04] (54:15 - 54:15)
+Jadi itu berbeda.
+
+[SPEAKER_04] (54:16 - 54:22)
+Dan nanti untuk visi kedepan workbook, chart yang sudah di-generate melalui mode change.
+
+[SPEAKER_04] (54:23 - 54:28)
+Itu akan bisa di-upgrade dan bisa di-buyokkan juga menjadi link-link.
+
+[SPEAKER_04] (54:28 - 54:30)
+Sama seperti 3D frame yang seperti ini.
+
+[SPEAKER_04] (54:32 - 54:59)
+tapi itu sekarang masih nongkrong lalu mungkin saya sedikit aja tentang bagaimana flow dari link dinamis ini intinya itu adalah mimpi ada link publik jadi kayak isinya agenthub.network.com slash view slash id jadi id itu maka akan meng-fetch backend buat memberikan dari garis asal itu intinya seperti itu
+
+[SPEAKER_04] (55:02 - 55:29)
+dan dia public view jadi semua orang masih bisa melihat chart yang atau dashboard yang bisa untuk sesi dari gif lagi yang itu saya lanjutkan ini pilihan dari pre-factor autentikasi menandatangani fitur type-line dan gif-line untuk dashboard ini untuk terdekatnya mau bisa mempromos dan ada operator kami sudah mendokumentasikan secara komponensi dalam wiki gitu ya
+
+[SPEAKER_04] (55:31 - 55:33)
+Jadi ini adalah fungsinya.
+
+[SPEAKER_04] (55:34 - 55:44)
+Kami sudah memberikan contoh dari masyarakat, MNM yang ada, jadi saya create form, UX decision, kontrak API, constraint, dan sebagainya.
+
+[SPEAKER_04] (55:45 - 55:50)
+Untuk backend dan content juga sudah ada dan ada juga overview tentang setting, style, dan sebagainya.
+
+[SPEAKER_04] (55:50 - 55:53)
+Jadi, konfigurasi vision terdekat itu sudah ada.
+
+[SPEAKER_04] (55:53 - 55:53)
+Nah,
+
+[SPEAKER_04] (56:01 - 56:27)
+untuk penumpang kedepannya ini nanti kalau aku sekarang itu cuma bisa satu dashboard jadi cuma bisa satu ini aja lagi kedepan itu dari mekanisme bisa lebih jadi biar bisa sekali tembak itu dia bisa nge generate banyak seperti ini gitu nanti biarkan misalnya aku coba adjust lagi terus nanti akan ada real time disening kayak gini dan oke
+
+[SPEAKER_04] (56:30 - 56:48)
+agen privacy itu menjelaskan tentang prediksi data yang pertama adalah ya jadi kemarin sempat diinvasi juga sama muslim itu dikatakan dua agen yang bisa prediksi misalnya user
+
+[SPEAKER_04] (56:57 - 57:25)
+nolong kondisikan bagaimana penjualan ke depan berdasarkan data yang kita tes disini AI agent itu bakalan bisa mengkondisi apa yang diinginkan usul dan dari yang saya pelajari dari dua depository juga ini jadi yang khususnya yang di MIE tadi itu ada agent yang memang dibuat untuk folder
+
+[SPEAKER_04] (57:26 - 57:45)
+seperti itu jadi di dalam agentnya itu dikasih sistem from yang tujuannya adalah untuk order nah kemudian agent juga bisa mengeksekusi sendiri lebih tepatnya itu eksekusinya di sandbox seperti itu
+
+[SPEAKER_04] (57:47 - 57:50)
+Xandbox bisa dibuat misalnya dari logger.
+
+[SPEAKER_02] (57:50 - 57:58)
+Jadi Xandbox itu tujuannya untuk mengekstusi kode prediksi dari item logger itu tersebut.
+
+[SPEAKER_04] (57:59 - 58:04)
+Kemudian akan muncul hasilnya yang akan dikasih ke backend.
+
+[SPEAKER_04] (58:06 - 58:10)
+Kalau sudah nanti bisa dimunculkan ke backend lewat saja kita cari.
+
+[SPEAKER_04] (58:10 - 58:14)
+Dan misalnya juga ada graphic yang masih tampan misalnya.
+
+[SPEAKER_04] (58:14 - 58:21)
+Yang warna hijau itu tadi adalah data awal, kemudian warna biru data prediksi.
+
+[SPEAKER_04] (58:21 - 58:24)
+Jadi seperti ini.
+
+[SPEAKER_04] (58:24 - 58:26)
+Ini itu saja sih kalau dari fitur prediksi.
+
+[SPEAKER_04] (58:27 - 58:30)
+Oke, ini aja sekali.
+
+[SPEAKER_04] (58:31 - 58:39)
+Jadi untuk kendaraan dan praktika ini, ini hanya perusahaan saja yang terhadap kita.
+
+[SPEAKER_04] (58:39 - 58:41)
+Bagaimana cara mengembalikan kendaraan?
+
+[SPEAKER_04] (58:41 - 58:42)
+Ini untuk prediksi.
+
+[SPEAKER_04] (58:46 - 58:48)
+Ya, ini bukannya question.
+
+[SPEAKER_04] (58:48 - 58:49)
+Yang ini Pak?
+
+[SPEAKER_04] (58:49 - 58:51)
+Ya, question atau kan lagi metabes.
+
+[SPEAKER_02] (58:51 - 59:00)
+Kalau nanti di dashboard, saya memang yang jadi pertanyaan saya nama itu kan adalah pas dimulai dashboardnya.
+
+[SPEAKER_02] (59:14 - 59:26)
+Pertama ini kalau kita taruh di situ question per question baru nanti dari question itu flow-nya dimasukkan ke dashboard secara regular.
+
+[SPEAKER_02] (59:27 - 59:31)
+Karena kan ada level kurang besar di situ.
+
+[SPEAKER_02] (59:32 - 59:37)
+Makanya ini yang ideal kalian yang menggunakan beda-beda itu kebayang sih.
+
+[SPEAKER_02] (59:37 - 59:38)
+Tapi bisa ya.
+
+[SPEAKER_02] (59:41 - 59:45)
+Karena itu sempat dilihat di news media, tidak bisa sih.
+
+[SPEAKER_02] (59:45 - 59:54)
+Jadi mungkin untuk ke depannya bakal bisa sempat di Facebook ya ada yang lain, bukan cap doang seperti itu.
+
+[SPEAKER_02] (59:55 - 59:57)
+Bisa dicoba.
+
+[SPEAKER_02] (59:57 - 60:08)
+Ada satu yang menunggu melengkapi jenis this world.
+
+[SPEAKER_02] (60:08 - 60:10)
+Itu juga harus menemukan.
+
+[SPEAKER_02] (60:14 - 60:19)
+Kalau sekarang kan AI memimpinkan, dia recommend grafisnya.
+
+[SPEAKER_02] (60:19 - 60:23)
+Tanpa kita lebih-lebih buat ini dalam bentuk bar.
+
+[SPEAKER_02] (60:26 - 60:34)
+Itu cek validasi hasilnya dengan... Kalau bikin dashboard.
+
+[SPEAKER_02] (60:34 - 60:38)
+Atau storytelling, data storytelling.
+
+[SPEAKER_02] (60:40 - 60:42)
+Kalau saya bikin di AI-nya,
+
+[SPEAKER_02] (60:43 - 60:44)
+Saya minta dia cek dengan itu.
+
+[SPEAKER_02] (60:45 - 60:54)
+Sehingga dia bisa menjelaskan kenapa kok pemulihan memilih jenis caster di sini dibandingkan, oh ini teks saja misalnya.
+
+[SPEAKER_02] (60:54 - 61:00)
+Bisa jadi karena semuanya harus dalam bentuk chart.
+
+[SPEAKER_02] (61:00 - 61:10)
+Kalau kita sudah bicara dashboard itu berbeda satu-satuan kan. Jadi ada yang bentuk teks, ada yang chart, ada yang table.
+
+[SPEAKER_02] (61:12 - 61:39)
+nah maka untuk nyusunnya itu kan berarti questionnya harus disesuaikan dengan bisa jadi pendekatannya dashboardnya dulu layoutnya disiapkan kalau lebih pecah oh bikin question ini question ini question ini untuk nanti mengisi dashboardnya atau bikin question-questionnya dulu baru dipomulkan dimasukkan ke dashboard ini kan masih kembali lagi ke tahapan generetnya ya kan kalau pakai pendekatan yang awal tadi
+
+[SPEAKER_02] (61:42 - 62:05)
+saya minta dia susun dulu layoutnya di dashboardnya baru dipecah nanti nanti pak dia nge-load sesuai dengan kebutuhan dashboardnya jadi bukan yang question-question baru disusun tapi dashboardnya dulu baru nanti perbagian itu dipecah-pecah karena
+
+[SPEAKER_02] (62:05 - 62:28)
+pada saat dia menetapkan posisi dan seterusnya prinsip yang dibanggainya prinsipnya data storytelling sama gestalt principle jadi posisi dan seterusnya itu ada tidak ada posibilitinya ada terus yang kedua nanti masukkan juga dalam evaluation nya namanya adalah
+
+[SPEAKER_02] (62:30 - 62:58)
+dashboard usability test atau datus evaluasi untuk pengguna saya belum melihat bagaimana ini untuk AI tapi maksudnya saya tadi saya sampaikan ke teman-teman yang minta untuk uji toolkitnya ini juga bisa jadi ada instrumennya, instrumen itu nanti dibagikan ke teman-teman itu
+
+[SPEAKER_02] (62:59 - 63:25)
+nanti mereka suruh ngenilai ini dashboardnya gimana gimana itu di luar istilah usability testnya sebuah saingan di buku ini masuklah juga dalam bagian lainnya nanti bakal di-plug dalam jokes misalnya ya ada di-plug terus nanti bagian nanti laporan-laporan evaluasi
+
+[SPEAKER_02] (63:32 - 63:33)
+Terima kasih.
+
+[SPEAKER_02] (63:52 - 63:59)
+database-nya berarti database-nya metabase yang dimasukkan di database saat ini.
+
+[SPEAKER_02] (63:59 - 64:02)
+Apa yang ada di metabase.
+
+[SPEAKER_02] (64:02 - 64:06)
+Kemudian query-nya.
+
+[SPEAKER_02] (64:06 - 64:10)
+Enggak, kalian enggak memanfaatkan juga yang query.
+
+[SPEAKER_02] (64:10 - 64:10)
+Ada, Pak.
+
+[SPEAKER_02] (64:10 - 64:12)
+Jadi kita akan cek dulu.
+
+[SPEAKER_04] (64:12 - 64:40)
+akan di metabase kan baru tabel aja tadi di metabasenya misal ada yang diinginkan user, kalau ada yang ngambil dari situ, gak bikin query baru oh, oke Pak, ini memang kalau membuat dashboard seo mode ini memang suaranya sudah pasti dashboard yang full dan banyak
+
+[SPEAKER_02] (64:42 - 65:00)
+ya bisa disediakan itu juga, kan ada komponen-komponennya korekular nariti ya, atau OBS Intersight OBS Intersight OBS Intersight OBS Intersight Intersight, bukan Inversan lah, Rumahan
+
+[SPEAKER_02] (65:09 - 65:30)
+silver silverlight apa lupa gini ya supersat pokoknya aws bi apa namanya gue ga tau punya aws dia punya kalau regular kan dia punya sama regular analitik kalau punya aws itu ah ada side nya lah kamu kan quick side
+
+[SPEAKER_02] (65:35 - 65:37)
+Nah website itu sama, milik punya rekan-rekan lainnya.
+
+[SPEAKER_02] (65:38 - 65:39)
+Jadi ya dashboardnya muncul.
+
+[SPEAKER_02] (65:40 - 65:46)
+Lalu nanti, bukan men-generate dashboard ya, untuk katanya.
+
+[SPEAKER_03] (65:47 - 65:53)
+Kan sudah pernah saya share kan, buku papernya yang Nah itu.
+
+[SPEAKER_02] (65:54 - 65:56)
+Diadain dulu, ada yang static-nya.
+
+[SPEAKER_02] (65:56 - 65:59)
+Yang di-generate-nya oleh AIDA.
+
+[SPEAKER_02] (65:59 - 66:00)
+Kemudian,
+
+[SPEAKER_02] (66:03 - 66:32)
+lihat varian bichatnya dia bukan mengenerate dashboard tapi bener-bener mengenerate apa istilahnya sound service sound service start nyala baru munculnya bukan dashboard tapi question tadi tapi di atasnya punya mereka juga begitu jadi begitu ditayang dia muncul langsung dashboardnya
+
+[SPEAKER_02] (66:33 - 66:55)
+data keseluruhan baru kalau usernya ingin membentilkan dari data itu di sebelah kanannya itu bisa setiap jaringan buatkan saya tapi yang gak mengubahkan ada disini nah punyanya orang-orang itu begitu udah jadi bisa ditambahkan tapi ditambahin manual
+
+[SPEAKER_02] (66:58 - 67:03)
+Nah yang saya mau sedih, yang punya kalian itu akan posisi yang bisa jadi di alam penjajah.
+
+[SPEAKER_02] (67:03 - 67:05)
+Ini kayak punya X-ray-nya Metabricks.
+
+[SPEAKER_02] (67:06 - 67:09)
+X-ray-nya Metabricks itu di-generate, cut-nya di-generate.
+
+[SPEAKER_02] (67:10 - 67:11)
+Nanti kalian bisa ambilin.
+
+[SPEAKER_02] (67:11 - 67:12)
+Ini yang saya pakai.
+
+[SPEAKER_02] (67:12 - 67:18)
+Tapi tetap aja taruhnya ke dashboard-nya kan masing-masing kan, amanuali lah.
+
+[SPEAKER_02] (67:18 - 67:23)
+Nah kalian bisa jadi punya posisi ini, metablock-nya dikembangkan dengan tadi.
+
+[SPEAKER_02] (67:23 - 67:24)
+Ujurin langsung semua, Pak.
+
+[SPEAKER_02] (67:28 - 67:51)
+user itu bisa saja mengubah sebagian dari sudah ada atau dia mau spesifik bisa jadi kalian buatin dulu yang pikiran tapi untuk pertanyaannya itu bisa saja dia specific question atau dashboard dan itu dashboard saya rasakan kenapa di beberapa yang saya
+
+[SPEAKER_02] (67:55 - 68:00)
+tidak review di oracle, itu dia tidak setinggalah yang dibutuhkan.
+
+[SPEAKER_02] (68:00 - 68:01)
+Parah saja.
+
+[SPEAKER_02] (68:01 - 68:05)
+Jadi saya tidak bisa ganti seluruhan, tidak.
+
+[SPEAKER_02] (68:06 - 68:10)
+Tapi hanya sebagian kartunya saja.
+
+[SPEAKER_04] (68:22 - 68:25)
+Terus tampilnya ini bisa digeser gitu ya Pak ya.
+
+[SPEAKER_04] (68:26 - 68:29)
+Misalnya lo pengen nama-nama personal apa gitu.
+
+[SPEAKER_02] (68:29 - 68:30)
+Ya itu makanya gue jadi pengen dekat.
+
+[SPEAKER_02] (68:30 - 68:32)
+Kalian explore dulu lah.
+
+[SPEAKER_02] (68:33 - 68:35)
+Punyanya AWS.
+
+[SPEAKER_02] (68:36 - 68:40)
+Enggak harus punya akses ke sana kan. YouTube kan ada yang sudah buat.
+
+[SPEAKER_02] (68:44 - 68:51)
+Gak harus seperti itu juga kan. Tapi paling mudah posisi dari aplikasi kalian itu akan seperti apa.
+
+[SPEAKER_02] (68:51 - 68:54)
+Sehingga next akan bisa disampaikan.
+
+[SPEAKER_02] (68:55 - 68:56)
+Aplikasi kalian itu seperti ini.
+
+[SPEAKER_02] (68:58 - 69:01)
+Jadi akan punya kelebihan seperti itu.
+
+[SPEAKER_02] (69:01 - 69:04)
+Berarti itu, kan ini ada seksi.
+
+[SPEAKER_04] (69:11 - 69:16)
+Nah kalau di cek ini kan dia emang paling senang dengan dashboard juga sendiri seorang.
+
+[SPEAKER_04] (69:16 - 69:17)
+Dan juga secara.
+
+[SPEAKER_04] (69:17 - 69:21)
+Nah berarti kalau yang di Oracle seharusnya ya ada di degree.
+
+[SPEAKER_04] (69:21 - 69:23)
+Iya.
+
+[SPEAKER_02] (69:23 - 69:27)
+Kalau yang Oracle kan kebetulan dia basisnya bukan chat.
+
+[SPEAKER_02] (69:27 - 69:29)
+Basisnya langsung BI.
+
+[SPEAKER_02] (69:30 - 69:31)
+Langsung dashboard keluar.
+
+[SPEAKER_02] (69:32 - 69:33)
+Chatnya itu penampang.
+
+[SPEAKER_04] (69:34 - 69:35)
+Oh iya penampang.
+
+[SPEAKER_02] (69:35 - 69:39)
+Kalau kalian kan basisnya adalah conversational BI.
+
+[SPEAKER_02] (69:41 - 69:59)
+maka sudah saya sampaikan posisi aplikasi gaya itu agak seperti apa sih dan melewati jam kalian ya
+
+[SPEAKER_03] (70:11 - 70:25)
+ini kan sebenernya aplikasi independen ini kan sebenernya aplikasi independen ini kan sebenernya aplikasi independen
+
+[SPEAKER_02] (70:40 - 71:09)
+Seharusnya bikin saling-saling masuk ke jalan, lalu saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke sini, saling-saling ke
+
+[SPEAKER_02] (71:10 - 71:20)
+yang memiliki hati-hati yang memiliki hati-hati.
+
+[SPEAKER_02] (71:40 - 71:50)
+Terima kasih.
+
+[SPEAKER_03] (72:06 - 72:13)
+berarti pas register itu anda lirik kayak role nya sebagai apa aja?
+
+[SPEAKER_02] (72:13 - 72:19)
+ya, ee... role nya sebagai apa ya?
+
+[SPEAKER_02] (72:19 - 72:25)
+default nya mungkin ketika user baru ada seperti user yang bisa melihat oh, iya iya iya iya iya
+
+[SPEAKER_02] (72:34 - 72:34)
+Terima kasih.
+
+[SPEAKER_04] (73:04 - 73:07)
+for keyword itu.
+
+[SPEAKER_04] (73:07 - 73:10)
+Bisa generate.
+
+[SPEAKER_04] (73:10 - 73:11)
+Bisa generate.
+
+[SPEAKER_04] (73:11 - 73:12)
+Ini cerita juga.
+
+[SPEAKER_04] (73:13 - 73:20)
+Kalau kan ada user keyword, terus ada bisa user admin, atau user editor.
+
+[SPEAKER_04] (73:20 - 73:25)
+Tapi keyword itu tetap bisa generate chart.
+
+[SPEAKER_02] (73:25 - 73:28)
+Ya, cuma melihat dan ngobrol, dia gak bisa menambahin koneksi keluar.
+
+[SPEAKER_02] (73:32 - 73:40)
+kalau di powerbinar itu filarnya ada Outer, Outer, Outer, Outer, Outer, Outer, Outer, Outer, Outer, Outer,
+
+[SPEAKER_02] (74:06 - 74:12)
+Jadi kalau misalnya itu dibuat konfigurasi kita sebagai sistem admin misalnya.
+
+[SPEAKER_02] (74:13 - 74:20)
+Kalau aku ingin koneksinya menggunakan... Kalau aku ingin koneksi autentikasi itu menggunakan...
+
+[SPEAKER_04] (74:40 - 74:52)
+Terima kasih.
+
+[SPEAKER_04] (75:05 - 75:06)
+Terima kasih.
+
+[SPEAKER_01] (75:34 - 75:53)
+ya mungkin disini ada progress ini sebenarnya langsung semarin tapi mungkin karena sifatnya sifatnya pipeline jadi kan disini kan sebenarnya ada yang pake medallion yang medallion itu nanti ada bronze, ada silver, ada blue
+
+[SPEAKER_02] (76:04 - 76:08)
+Jadi disini kan ada tabel ya, browns loop.
+
+[SPEAKER_02] (76:08 - 76:14)
+Untuk generalnya dia ada dari beberapa source.
+
+[SPEAKER_01] (76:14 - 76:20)
+Pertama itu ada google.com.id, itu kan disitu ada
+
+[SPEAKER_01] (76:33 - 76:34)
+Pak Herka.
+
+[SPEAKER_01] (76:41 - 77:09)
+sama rating, nah itu juga ditarik disini itu sudah ada di rating, base score, price, attention dan sebagainya itu sudah di konteks ini ada ada contohnya ini dari youtube, terus juga ada youtube kalau dari youtube itu pakai fbi dan youtube itu bakal menerima channel, nanti disini channel itu nanti misalnya channel masuk itu nanti kelihatan oh subscriber pada tanggal ini berapa like-nya, suka suka suka dan berapa terus juga bisa menarik komentar
+
+[SPEAKER_01] (77:10 - 77:19)
+per video, jadi video itu misalnya komentarnya apa aja, dan juga seharusnya video, misalnya video itu like-nya berapa, share-nya berapa dan sebagainya.
+
+[SPEAKER_01] (77:19 - 77:20)
+Itu dari yang Youtube.
+
+[SPEAKER_01] (77:21 - 77:26)
+Selain itu, ada juga Playstore, ini juga cuma apa ya, komentar lah isinya.
+
+[SPEAKER_01] (77:27 - 77:48)
+dan terakhir itu yang kemarin baru itu adalah media sosial jadi dia ada tiktok, disini ada teks, ada instagram nah jadi misalnya kalau di instagram itu dia itu tarik post dari sebuah profil, saya sudah coba beberapa disini ini kan ada postnya, ini bisa dilihat ya ini data aslinya ya
+
+[SPEAKER_01] (77:59 - 78:26)
+ya intinya ini ada postingannya post captionnya dan lain sebagainya nah ini juga bisa dilihat komennya jadi per post itu ada berapa nah ini bisa terlihat disini jadi komentar-komentar dari profil kita bisa dilihatkan kalau yang instagram itu masih lebih mudah karena apa ya yaitu
+
+[SPEAKER_01] (78:27 - 78:41)
+ngambilnya di profile kita, yang agak sulit itu X, kelihatannya seperti netwitch, jadi saya ngambilnya itu komentar orang random jadi misalnya search jalin, itu enggak semuanya tentang produk kita, bisa dari ya, I don't know, iya
+
+[SPEAKER_01] (78:44 - 79:09)
+tapi itu nantinya makanya nanti setelah ini mau dicoba apa namanya nge-filter lah mana yang sebenarnya lewat mana yang juga terus juga di-tag jadi misalnya oh ini tentang fitur ini tentang apa supaya nanti pas di-upgrade di goal itu lebih gampang juga bisa filter oh ini mau nge-filter namanya misalnya sentimennya yang bagus tapi tentang perfitur oh ini seperti apa itu sebagainya itu untuk bronze yang mungkin siapa-siapa bisa nge-filter
+
+[SPEAKER_05] (79:18 - 79:44)
+selanjutnya untuk searchernya sendiri kan kemarin perkesatannya itu udah di data platformnya masih belum semua tablenya clean selanjutnya ini semua tablenya udah di clean jika datanya sudah ke 2 ini mungkin salah dosenya ada yang 3 selanjutnya itu di goldnya goldnya ini juga sudah
+
+[SPEAKER_05] (79:44 - 80:10)
+jadi berbentuk penggunaan plot storyline-nya tapi di sini ada perbedaan di place plot karena tidak ada di place plot yang di ingest pada percaya itu kan hingga yang raw on that plot jadi di place plot itu sudah di kategorikan dan di pengguna plot storyline-nya itu namanya constellation storyline ini untuk aksi desa dan perkuraan sudah saya buka
+
+[SPEAKER_05] (80:12 - 80:39)
+dan untuk implementasinya selanjutnya itu yaitu di dashboard metamix-nya dan untuk melton selanjutnya itu mungkin karena data yang dari sosial media ini masih dicoba untuk filter-in jadi menggunakan data komentar dari youtube playstore, appstore ini digunakan untuk masalah yang sentimen analisis dan juga rempatan uang yang kayak misal komentar internet ux atau tentang harga dan tentang fitur tertentu
+
+[SPEAKER_02] (80:41 - 80:44)
+Yang bagian itu nanti ada di mana?
+
+[SPEAKER_02] (80:44 - 80:47)
+Aspeknya itu atau topiknya itu?
+
+[SPEAKER_01] (80:48 - 80:50)
+Ini seharusnya di silver ya.
+
+[SPEAKER_01] (80:51 - 80:53)
+Soalnya kan kalau bronze itu yang apa adanya kan ya?
+
+[SPEAKER_00] (80:53 - 80:54)
+Udah, udah.
+
+[SPEAKER_00] (80:54 - 80:55)
+Taruh aja dulu.
+
+[SPEAKER_01] (80:55 - 80:57)
+Ini barulah di silver ya.
+
+[SPEAKER_01] (80:57 - 81:01)
+Kalimantan itu di bronze itu ditadain, oh ini relevan.
+
+[SPEAKER_01] (81:01 - 81:04)
+Kalau ini nggak, di matis relat, no, nggak relevan.
+
+[SPEAKER_01] (81:04 - 81:04)
+Satu, dua, dua.
+
+[SPEAKER_01] (81:05 - 81:06)
+Tapi dia nggak hapus datanya ya.
+
+[SPEAKER_01] (81:06 - 81:08)
+Pokoknya apa adanya itu di silver.
+
+[SPEAKER_01] (81:08 - 81:10)
+Nanti di silver baru yang pilih yang relevan.
+
+[SPEAKER_02] (81:13 - 81:31)
+kalau kita teks processing berarti kan traffic itu masuk di nodes nya proses cleansing stop by removal kemudian apa itu itu semua dilakukan kita filter baru nanti code word nya itu
+
+[SPEAKER_02] (81:41 - 81:49)
+Maksud saya bukan hanya teksnya, tapi poin-poin.
+
+[SPEAKER_05] (81:49 - 81:51)
+Yang dikategorikan.
+
+[SPEAKER_02] (81:51 - 81:55)
+Ya, itu dimana cara mengiktrasi poin.
+
+[SPEAKER_05] (81:57 - 82:08)
+Untuk yang kemarin, yang pertama bisa pakai geografi teks lain, yang kedua mungkin berdasarkan data yang masuk itu dikategorikan.
+
+[SPEAKER_02] (82:10 - 82:25)
+untuk ber-topic untuk ber-topic ini bahasanya dikaitnya bahasa Inggris atau Indonesia ya?
+
+[SPEAKER_01] (82:25 - 82:28)
+karena kan kalau kita tuh bahasanya bahasa Inggris atau dialog bisa semua?
+
+[SPEAKER_02] (82:28 - 82:39)
+ya bisa saja, misalkan ya memang ada yang memfadernya dulu baru kemudian masuk sana atau pakai skill-able
+
+[SPEAKER_02] (82:40 - 83:06)
+tentang topik-topik saya maksud untuk yang ini fokusnya gini maksud saya di bagian summary-nya atau di bagian book-nya itu bukan lagi bukan lagi text-nya tetapi informasinya apanya jadi aspeknya ataupun nanti topiknya
+
+[SPEAKER_02] (83:09 - 83:24)
+di tahapan ada yang namanya aspect-based sentiment analysis atau APSA ya itu pendekatannya adalah dilakukan setelah segera begitu dilakukan pendekatannya jadi apakah kemudian dia itu topiknya the extraction
+
+[SPEAKER_02] (83:36 - 83:59)
+ketemu dari seribu ulasan akan menentu sekian topik baru sekian topik ini di match dengan aspeknya jadi kalau misalkan kalian bicara tentang Usability aplikasi mana saja ulasan-ulasan yang masuk dalam kelompok Usability aplikasi bisa dengan dari ulasannya
+
+[SPEAKER_02] (84:00 - 84:28)
+kemudian di ekstrasi topiknya topik masuk dia masuk ke aspek nyaman di dalam disiplin ini apakah di kenyamanan performance atau apapun metriknya sebaiknya memang dibuat fix pendekatan bisa beragam ada pendekatan yang tadi bottom up apapun adanya data dan topik itu yang dipimpulkan baru dikelompokkan nah yang pendekatan bottom up itu modelnya kita akan mendapatkan
+
+[SPEAKER_02] (84:29 - 84:55)
+hidden aspeknya bakal dapat tetapi kalau kita sudah tentukan di awal misalkan matriknya pakai matriknya usability matrik misalkan pakai circle atau yang lain untuk matrik ukuran ini nya berarti kan kita sudah tentukan di awal matrik yang di ukur performance usability apa lagi ya
+
+[SPEAKER_02] (84:56 - 85:25)
+jadi misalnya ada stack harga dan seterusnya itu bisa ditentukan dulu baru di setting kan nah menariknya kalau pakai modal bottom up padahal kita akan bisa mendapatkan yang gak ada nih yang kita gak pertahankan sebelumnya tapi kalau tidak kita pertahankan sebelumnya maksudnya kayak ini ya yang saya pilih ABCD ini cukup berapa ulasan bisa juga kita setelah sini karena setelah ini yang terbaru jauh sehingga ulasan pembuna yang mungkin bicara tentang
+
+[SPEAKER_02] (85:27 - 85:54)
+frog misalkan, setidaknya tidak terdetek bahkan di kasusnya apa, dia mempunyai aplikasi itu oh ternyata saya bisa sih aplikasi-aplikasi ada golong di bagian kiri nah ulasan golongnya itu tidak akan tertarik ke atas karena kita tidak tentuin, oh ini tidak duduk dengan semua aspek itu semua topik masuk maka mungkin untuk awal, bisa saja tadi modelnya berdekatan topik version dulu, munculkan saja topik apa saja yang muncul di dalam
+
+[SPEAKER_02] (85:55 - 86:21)
+ulasan ini mirip punya kasusnya COVID-19 di COVID-19 itu ada pajar pas dulu ada COVID-19 oke apa saja yang ingin dibahas oh bidang ekonomi, bidang sosial oke berdekatan awalnya itu lagi topik dulu aja berarti ya oh iya topik yang dulu apa nanti dari situ baru dikelompokkan apa sih dalam bidang apabila memang itu baik bisa pakai tentuan lain apa COVID-19
+
+[SPEAKER_02] (86:28 - 86:53)
+tantangan itu kan kalau beragam misalkan kan ada dua yang ditarik topiknya dan sentimennya dia topiknya ini sentimennya apa positif negatif atau negatif untuk tahun awal bagian ini nanti di bagian processingnya processingnya itu misalkan untuk yang
+
+[SPEAKER_02] (86:56 - 86:57)
+Intention di dalam teks itu di skip dulu.
+
+[SPEAKER_02] (86:57 - 87:03)
+Jadi kamu pada saat masuk ke silvernya di normalisasi dulu, cari kata bangunya.
+
+[SPEAKER_02] (87:03 - 87:03)
+Parah.
+
+[SPEAKER_02] (87:17 - 87:46)
+orang-orang atau ada yang sarkasm itu kan sulit juga diindexin itu kita ambil kata-katanya aja kita enggak masukkan indexin di dalam text jadi dia mau nulis kita asumsikan dia nulisnya setelah gitu walaupun mungkin maksudnya dia marah gitu ya kan sulit bedain dia marah itu salah typo itu enggak bisa nah ambil saya batasan awalnya itu tadi untuk di preprocessing ambilku normalize formatnya
+
+[SPEAKER_02] (87:47 - 88:09)
+intinya ngambil copy apa yang dibicarain belum sampe ke emotion mungkin di roadmap berikutnya deh kali ya untuk emotion itu, tapi paling mudah copy apa yang dibicarain itu dulu yang saya ekonomi temen sekalian ga orang sih ngerengin?
+
+[SPEAKER_02] (88:09 - 88:10)
+3 tahun usernya
+
+[SPEAKER_02] (88:16 - 88:18)
+Marah walaupun dia enggak pakai emoticon.
+
+[SPEAKER_02] (88:18 - 88:36)
+Nah yang menarik ini calon yang berdua nih.
+
+[SPEAKER_02] (88:37 - 88:39)
+Pernah ngobrol enggak?
+
+[SPEAKER_02] (88:39 - 88:42)
+Terus nantinya akan.
+
+[SPEAKER_02] (88:42 - 88:43)
+Kan metabot ini gini ya.
+
+[SPEAKER_02] (88:43 - 88:45)
+Terus yang biaya berdata kan bisa begitu.
+
+[SPEAKER_02] (88:49 - 88:51)
+Terima kasih.
+
+[SPEAKER_02] (89:21 - 89:22)
+Terima kasih.
+
+[SPEAKER_01] (89:50 - 89:51)
+Selamat sore semua, Assalamualaikum Wr.
+
+[SPEAKER_01] (89:51 - 89:51)
+Wb.
+
+[SPEAKER_02] (90:19 - 90:21)
+Terima kasih telah menonton.

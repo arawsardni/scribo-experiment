@@ -1,0 +1,35 @@
+============================================================
+  EVALUATION REPORT
+  Model: Qwen/Qwen3-ASR-1.7B
+  Compute Type: 4-bit + CPU Offload
+  Lang config: auto (ASR)
+  Model Load Time : 7.8 sec
+  Model VRAM Base : 2266.0 MB (Allocated), 2266.0 MB (Reserved)
+============================================================
+
+📁 (Jalin-AFO) 32.33-Meeting-ID
+   Ground Truth : 2669 words, 17764 chars, 143 segments
+   Hypothesis   : 3003 words, 19378 chars
+   WER          : 26.15%
+   CER          : 15.92%
+   Duration     : 1953.3s (32m 33s)
+   Inference    : 239.6s
+   RTF          : 0.1227
+   Peak VRAM    : 2348.0 MB (Allocated), 2348.0 MB (Reserved)
+
+📁 (Jalin-ITO) 1.30.37-Meeting-ID
+   Ground Truth : 7551 words, 47930 chars, 406 segments
+   Hypothesis   : 9646 words, 60136 chars
+   WER          : 74.92%
+   CER          : 52.74%
+   Duration     : 5437.4s (90m 37s)
+   Inference    : 705.6s
+   RTF          : 0.1298
+   Peak VRAM    : 2360.0 MB (Allocated), 2360.0 MB (Reserved)
+
+------------------------------------------------------------
+  AVERAGE WER: 50.53%
+  AVERAGE CER: 34.33%
+  AVERAGE RTF: 0.1263
+  AVERAGE PEAK VRAM: 2354.0 MB
+------------------------------------------------------------

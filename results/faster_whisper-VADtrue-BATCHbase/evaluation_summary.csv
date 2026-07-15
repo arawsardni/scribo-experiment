@@ -1,0 +1,3 @@
+audio_file,gt_segments,gt_chars,gt_words,hyp_chars,hyp_words,wer,cer,audio_duration_sec,inference_time_sec,rtf,vram_allocated_mb,vram_reserved_mb
+(Jalin-AFO) 32.33-Meeting-ID,143,17764,2669,17513,2617,12.25,6.6,1953.3,116.9,0.0599,2874.0,2874.0
+(Jalin-ITO) 1.30.37-Meeting-ID,406,47930,7551,44511,7190,40.74,28.04,5437.4,418.2,0.0769,3066.0,3066.0

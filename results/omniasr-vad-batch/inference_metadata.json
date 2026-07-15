@@ -1,0 +1,29 @@
+{
+  "model": "omniASR_LLM_Unlimited_1B_v2",
+  "lang_config": "auto (tanpa lang)",
+  "model_load_time_sec": 5.2,
+  "model_vram_allocated_mb": 4542.1,
+  "model_vram_reserved_mb": 4744.0,
+  "results": [
+    {
+      "audio_file": "(Jalin-AFO) 32.33-Meeting-ID.wav",
+      "file_size_mb": 59.6,
+      "audio_duration_sec": 1953.3,
+      "inference_time_sec": 487.1,
+      "rtf": 0.2494,
+      "vram_allocated_mb": 5723.3,
+      "vram_reserved_mb": 6006.0,
+      "transcription_length_chars": 18022
+    },
+    {
+      "audio_file": "(Jalin-ITO) 1.30.37-Meeting-ID.wav",
+      "file_size_mb": 165.9,
+      "audio_duration_sec": 5437.4,
+      "inference_time_sec": 1355.9,
+      "rtf": 0.2494,
+      "vram_allocated_mb": 5724.4,
+      "vram_reserved_mb": 6074.0,
+      "transcription_length_chars": 55141
+    }
+  ]
+}

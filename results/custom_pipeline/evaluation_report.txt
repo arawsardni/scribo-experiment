@@ -1,0 +1,36 @@
+============================================================
+  EVALUATION REPORT
+  Model: faster-whisper-large-v3-custom-pyannote
+  Lang config: N/A
+  Model Load Time : 0.0 sec
+============================================================
+
+📁 (Jalin-AFO) 32.33-Meeting-ID
+   Ground Truth : 2669 words, 17764 chars, 143 segments
+   Hypothesis   : 2602 words, 17215 chars
+   WER          : 12.03%
+   CER          : 6.6%
+   DER          : 28.69%
+   Duration     : 1953.3s (32m 33s)
+   Inference    : 127.3s
+   RTF          : 0.0652
+   Peak VRAM    : 2463.2 MB (Allocated), 2463.2 MB (Reserved)
+
+📁 (Jalin-ITO) 1.30.37-Meeting-ID
+   Ground Truth : 7551 words, 47930 chars, 406 segments
+   Hypothesis   : 6936 words, 42888 chars
+   WER          : 45.98%
+   CER          : 31.83%
+   DER          : 41.59%
+   Duration     : 5437.4s (90m 37s)
+   Inference    : 322.0s
+   RTF          : 0.0592
+   Peak VRAM    : 3473.2 MB (Allocated), 3473.2 MB (Reserved)
+
+------------------------------------------------------------
+  AVERAGE WER: 29.00%
+  AVERAGE CER: 19.21%
+  AVERAGE DER: 35.14%
+  AVERAGE RTF: 0.0622
+  AVERAGE PEAK VRAM: 2968.2 MB
+------------------------------------------------------------

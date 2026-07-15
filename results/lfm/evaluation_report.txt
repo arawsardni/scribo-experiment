@@ -1,0 +1,35 @@
+============================================================
+  EVALUATION REPORT
+  Model: LiquidAI/LFM2.5-Audio-1.5B
+  Compute Type: bf16
+  Lang config: indonesian
+  Model Load Time : 29.7 sec
+  Model VRAM Base : 6212.0 MB (Allocated), 6212.0 MB (Reserved)
+============================================================
+
+📁 (Jalin-AFO) 32.33-Meeting-ID
+   Ground Truth : 2669 words, 17764 chars, 143 segments
+   Hypothesis   : 5077 words, 29059 chars
+   WER          : 185.8%
+   CER          : 114.48%
+   Duration     : 1953.3s (32m 33s)
+   Inference    : 146.3s
+   RTF          : 0.0749
+   Peak VRAM    : 6244.0 MB (Allocated), 6244.0 MB (Reserved)
+
+📁 (Jalin-ITO) 1.30.37-Meeting-ID
+   Ground Truth : 7551 words, 47930 chars, 406 segments
+   Hypothesis   : 18980 words, 90110 chars
+   WER          : 249.94%
+   CER          : 142.26%
+   Duration     : 5437.4s (90m 37s)
+   Inference    : 326.5s
+   RTF          : 0.0601
+   Peak VRAM    : 6246.0 MB (Allocated), 6246.0 MB (Reserved)
+
+------------------------------------------------------------
+  AVERAGE WER: 217.87%
+  AVERAGE CER: 128.37%
+  AVERAGE RTF: 0.0675
+  AVERAGE PEAK VRAM: 6245.0 MB
+------------------------------------------------------------

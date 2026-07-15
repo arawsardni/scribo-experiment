@@ -1,0 +1,30 @@
+{
+  "model": "Qwen/Qwen3-ASR-1.7B",
+  "compute_type": "4-bit + CPU Offload",
+  "lang_config": "auto (ASR)",
+  "model_load_time_sec": 7.8,
+  "model_vram_allocated_mb": 2266.0,
+  "model_vram_reserved_mb": 2266.0,
+  "results": [
+    {
+      "audio_file": "(Jalin-AFO) 32.33-Meeting-ID.wav",
+      "file_size_mb": 59.6,
+      "audio_duration_sec": 1953.3,
+      "inference_time_sec": 239.6,
+      "rtf": 0.1227,
+      "vram_allocated_mb": 2348.0,
+      "vram_reserved_mb": 2348.0,
+      "transcription_length_chars": 19378
+    },
+    {
+      "audio_file": "(Jalin-ITO) 1.30.37-Meeting-ID.wav",
+      "file_size_mb": 165.9,
+      "audio_duration_sec": 5437.4,
+      "inference_time_sec": 705.6,
+      "rtf": 0.1298,
+      "vram_allocated_mb": 2360.0,
+      "vram_reserved_mb": 2360.0,
+      "transcription_length_chars": 60136
+    }
+  ]
+}

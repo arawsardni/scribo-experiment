@@ -1,0 +1,31 @@
+{
+  "model": "faster-whisper-large-v3-custom-pyannote",
+  "results": [
+    {
+      "audio_file": "(Jalin-AFO) 32.33-Meeting-ID.wav",
+      "file_size_mb": 59.6,
+      "audio_duration_sec": 1953.3,
+      "diarization_time_sec": 55.3,
+      "transcription_time_sec": 72.0,
+      "inference_time_sec": 127.3,
+      "rtf": 0.0652,
+      "vram_allocated_mb": 2463.2,
+      "vram_reserved_mb": 2463.2,
+      "speaker_count": 5,
+      "transcription_length_chars": 17215
+    },
+    {
+      "audio_file": "(Jalin-ITO) 1.30.37-Meeting-ID.wav",
+      "file_size_mb": 165.9,
+      "audio_duration_sec": 5437.4,
+      "diarization_time_sec": 150.8,
+      "transcription_time_sec": 171.2,
+      "inference_time_sec": 322.0,
+      "rtf": 0.0592,
+      "vram_allocated_mb": 3473.2,
+      "vram_reserved_mb": 3473.2,
+      "speaker_count": 6,
+      "transcription_length_chars": 42888
+    }
+  ]
+}

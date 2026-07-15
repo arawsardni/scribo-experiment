@@ -1,0 +1,36 @@
+============================================================
+  EVALUATION REPORT
+  Model: whisperx-large-v3-community-1
+  Lang config: N/A
+  Model Load Time : 0.0 sec
+============================================================
+
+📁 (Jalin-AFO) 32.33-Meeting-ID
+   Ground Truth : 2669 words, 17764 chars, 143 segments
+   Hypothesis   : 2683 words, 17587 chars
+   WER          : 14.24%
+   CER          : 8.36%
+   DER          : 40.47%
+   Duration     : 1953.3s (32m 33s)
+   Inference    : 128.6s
+   RTF          : 0.0658
+   Peak VRAM    : 2361.2 MB (Allocated), 2361.2 MB (Reserved)
+
+📁 (Jalin-ITO) 1.30.37-Meeting-ID
+   Ground Truth : 7551 words, 47930 chars, 406 segments
+   Hypothesis   : 7192 words, 44808 chars
+   WER          : 44.1%
+   CER          : 30.06%
+   DER          : 52.14%
+   Duration     : 5437.4s (90m 37s)
+   Inference    : 319.7s
+   RTF          : 0.0588
+   Peak VRAM    : 2385.2 MB (Allocated), 2385.2 MB (Reserved)
+
+------------------------------------------------------------
+  AVERAGE WER: 29.17%
+  AVERAGE CER: 19.21%
+  AVERAGE DER: 46.30%
+  AVERAGE RTF: 0.0623
+  AVERAGE PEAK VRAM: 2373.2 MB
+------------------------------------------------------------

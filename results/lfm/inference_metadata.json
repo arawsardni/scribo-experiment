@@ -1,0 +1,30 @@
+{
+  "model": "LiquidAI/LFM2.5-Audio-1.5B",
+  "compute_type": "bf16",
+  "lang_config": "indonesian",
+  "model_load_time_sec": 29.7,
+  "model_vram_allocated_mb": 6212.0,
+  "model_vram_reserved_mb": 6212.0,
+  "results": [
+    {
+      "audio_file": "(Jalin-AFO) 32.33-Meeting-ID.wav",
+      "file_size_mb": 59.6,
+      "audio_duration_sec": 1953.3,
+      "inference_time_sec": 146.3,
+      "rtf": 0.0749,
+      "vram_allocated_mb": 6244.0,
+      "vram_reserved_mb": 6244.0,
+      "transcription_length_chars": 29059
+    },
+    {
+      "audio_file": "(Jalin-ITO) 1.30.37-Meeting-ID.wav",
+      "file_size_mb": 165.9,
+      "audio_duration_sec": 5437.4,
+      "inference_time_sec": 326.5,
+      "rtf": 0.0601,
+      "vram_allocated_mb": 6246.0,
+      "vram_reserved_mb": 6246.0,
+      "transcription_length_chars": 90110
+    }
+  ]
+}

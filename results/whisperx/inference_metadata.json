@@ -1,0 +1,33 @@
+{
+  "model": "whisperx-large-v3-community-1",
+  "results": [
+    {
+      "audio_file": "(Jalin-AFO) 32.33-Meeting-ID.wav",
+      "file_size_mb": 59.6,
+      "audio_duration_sec": 1953.3,
+      "diarization_time_sec": 55.2,
+      "transcription_time_sec": 44.0,
+      "alignment_time_sec": 29.3,
+      "inference_time_sec": 128.6,
+      "rtf": 0.0658,
+      "vram_allocated_mb": 2361.2,
+      "vram_reserved_mb": 2361.2,
+      "speaker_count": 6,
+      "transcription_length_chars": 17587
+    },
+    {
+      "audio_file": "(Jalin-ITO) 1.30.37-Meeting-ID.wav",
+      "file_size_mb": 165.9,
+      "audio_duration_sec": 5437.4,
+      "diarization_time_sec": 150.6,
+      "transcription_time_sec": 99.3,
+      "alignment_time_sec": 69.7,
+      "inference_time_sec": 319.7,
+      "rtf": 0.0588,
+      "vram_allocated_mb": 2385.2,
+      "vram_reserved_mb": 2385.2,
+      "speaker_count": 6,
+      "transcription_length_chars": 44808
+    }
+  ]
+}

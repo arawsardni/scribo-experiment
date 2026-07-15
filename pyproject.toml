@@ -1,0 +1,20 @@
+[project]
+name = "asr-experiment"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "faster-whisper>=1.2.1",
+    "jiwer>=4.0.0",
+    "omnilingual-asr>=0.2.0",
+    "torchaudio==2.8.0",
+    "nvidia-ml-py",
+    "liquid-audio",
+    "qwen-asr",
+    "bitsandbytes",
+    "accelerate",
+    "transformers>=4.54.0",
+    "mistral-common",
+]
+
